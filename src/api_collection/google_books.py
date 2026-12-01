@@ -36,6 +36,9 @@ CANDIDATE_FIELDS = ["query_id", "candidate_id", "candidate_rank", "query_isbn13"
                     "subtitle", "authors_raw", "publisher", "published_date_raw", "industry_identifiers_raw",
                     "categories_raw", "language_raw", "page_count_raw", "print_type", "availability_raw",
                     "identifier_match_status", "query_method", "page_start_index", "item_position", "raw_file"]
+DUPLICATE_FIELDS = ["query_id", "volume_id", "reject_reason", "retained_candidate_id",
+                    "retained_raw_file", "retained_page_start_index", "retained_item_position",
+                    "raw_file", "search_method", "page_start_index", "item_position", "raw_item_json"]
 RETRYABLE = {408, 429, 500, 502, 503, 504}
 
 
@@ -266,12 +269,19 @@ def make_candidate(query, item, rank, method, start, position, raw_file):
             "item_position": position, "raw_file": raw_file}
 
 
-def collect_query(client, query, page_size=10, max_pages=10):
+def collect_query(client, query, page_size=10, max_pages=10, duplicate_rows=None):
+    """Collect distinct volumes per query and optionally record every repeated raw item.
+
+    The same volume in a different query is retained for downstream matching.
+    The existing return tuple is unchanged for backward compatibility.
+    """
+    if duplicate_rows is None:
+        duplicate_rows = []
     result = {"query_id": query["query_id"], "query_type": query["query_type"], "query_isbn13": query["isbn13"],
               "query_title": query["query_title"], "query_author": query["query_author"], "status": "error",
               "candidate_count": 0, "page_count": 0, "raw_item_rows": 0, "duplicate_volume_occurrences": 0,
               "first_reported_total": "", "last_reported_total": "", "stop_reason": "", "notes": "", "raw_files": ""}
-    pages, candidates, seen = [], [], set()
+    pages, candidates, seen = [], [], {}
     reasons = []
     try:
         terms = query_terms(query)
@@ -286,10 +296,26 @@ def collect_query(client, query, page_size=10, max_pages=10):
                 for position, item in enumerate(items, 1):
                     if item["id"] in seen:
                         result["duplicate_volume_occurrences"] += 1
+                        first = seen[item["id"]]
+                        duplicate_rows.append({
+                            "query_id": query["query_id"],
+                            "volume_id": item["id"],
+                            "reject_reason": "duplicate_volume_within_query",
+                            "retained_candidate_id": first["candidate_id"],
+                            "retained_raw_file": first["raw_file"],
+                            "retained_page_start_index": first["page_start_index"],
+                            "retained_item_position": first["item_position"],
+                            "raw_file": meta["file"],
+                            "search_method": method,
+                            "page_start_index": start,
+                            "item_position": position,
+                            "raw_item_json": jd(item),
+                        })
                         continue
-                    seen.add(item["id"])
                     new += 1
-                    candidates.append(make_candidate(query, item, len(candidates) + 1, method, start, position, meta["file"]))
+                    candidate = make_candidate(query, item, len(candidates) + 1, method, start, position, meta["file"])
+                    seen[item["id"]] = candidate
+                    candidates.append(candidate)
                 pages.append({"query_id": query["query_id"], "search_method": method, "start_index": start,
                               "max_results": page_size, "reported_total": total, "raw_item_count": len(items),
                               "new_volume_count": new, "raw_file": meta["file"], "source_url": meta["source_url"]})
@@ -383,9 +409,9 @@ def main():
                     if any(r["query_type"] == kind for r in queries)]
     verify_manifest(ROOT)
     client = GoogleBooksCache(api_key=key, offline=args.offline)
-    results, candidates, pages = [], [], []
+    results, candidates, pages, duplicate_rows = [], [], [], []
     for i, query in enumerate(selected, 1):
-        result, items, page_rows = collect_query(client, query, args.page_size, args.max_pages)
+        result, items, page_rows = collect_query(client, query, args.page_size, args.max_pages, duplicate_rows=duplicate_rows)
         results.append(result)
         candidates.extend(items)
         pages.extend(page_rows)
@@ -394,11 +420,15 @@ def main():
     assert sum(r["candidate_count"] for r in results) == len(candidates)
     assert sum(r["page_count"] for r in results) == len(pages)
     assert len({c["candidate_id"] for c in candidates}) == len(candidates)
+    assert len(duplicate_rows) == sum(r["duplicate_volume_occurrences"] for r in results)
+    assert sum(r["raw_item_rows"] for r in results) == len(candidates) + len(duplicate_rows)
     suffix = "_pilot" if args.pilot else ""
     out = ROOT / INTERIM
     write_csv(out / f"google_books_queries{suffix}.csv", QUERY_FIELDS, results)
     write_csv(out / f"google_books_candidates{suffix}.csv", CANDIDATE_FIELDS, candidates)
     write_csv(out / f"google_books_pages{suffix}.csv", PAGE_FIELDS, pages)
+    write_csv(ROOT / "data" / "rejected" / f"google_books_pagination_duplicates{suffix}.csv",
+              DUPLICATE_FIELDS, duplicate_rows)
     counts = Counter(r["status"] for r in results)
     summary = {"pilot": args.pilot, "offline": args.offline, "query_plan_count": len(queries),
                "processed_queries": len(results), "status_counts": dict(sorted(counts.items())),

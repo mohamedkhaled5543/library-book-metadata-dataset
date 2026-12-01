@@ -1,3 +1,6 @@
-requests
-beautifulsoup4
-pytest
+requests==2.34.2
+beautifulsoup4==4.15.0
+pytest==9.2.0
+pandas==2.2.3
+matplotlib==3.10.8
+numpy==2.3.5

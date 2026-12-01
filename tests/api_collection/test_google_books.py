@@ -98,6 +98,39 @@ class TestGoogleBooks(unittest.TestCase):
         self.assertEqual(row["raw_item_rows"], 4)
         self.assertEqual(row["duplicate_volume_occurrences"], 1)
 
+    def test_duplicate_log_preserves_both_raw_locations_and_full_item(self):
+        client = Mock()
+        repeated = item("B")
+        client.get.side_effect = [page(4, [item("A"), repeated], "first.json"),
+                                  page(4, [repeated, item("C")], "later.json")]
+        duplicates = []
+        row, candidates, pages = collect_query(client, query(), page_size=2,
+                                                duplicate_rows=duplicates)
+        self.assertEqual(len(duplicates), 1)
+        duplicate = duplicates[0]
+        self.assertEqual(duplicate["volume_id"], "B")
+        self.assertEqual(duplicate["reject_reason"], "duplicate_volume_within_query")
+        self.assertEqual(duplicate["retained_candidate_id"], candidates[1]["candidate_id"])
+        self.assertEqual(duplicate["retained_raw_file"], "first.json")
+        self.assertEqual(duplicate["retained_page_start_index"], 0)
+        self.assertEqual(duplicate["retained_item_position"], 2)
+        self.assertEqual(duplicate["raw_file"], "later.json")
+        self.assertEqual(duplicate["page_start_index"], 2)
+        self.assertEqual(duplicate["item_position"], 1)
+        self.assertEqual(json.loads(duplicate["raw_item_json"]), repeated)
+        self.assertEqual(row["raw_item_rows"], len(candidates) + len(duplicates))
+
+    def test_same_volume_in_different_queries_is_not_rejected(self):
+        duplicates = []
+        for query_id in ("q1", "q2"):
+            request = dict(query(), query_id=query_id)
+            client = Mock()
+            client.get.return_value = page(1, [item("A")])
+            row, candidates, _ = collect_query(client, request, duplicate_rows=duplicates)
+            self.assertEqual(candidates[0]["candidate_id"], f"{query_id}:A")
+            self.assertEqual(row["candidate_count"], 1)
+        self.assertEqual(duplicates, [])
+
     def test_repeated_page_stops(self):
         client = Mock()
         client.get.side_effect = [page(20, [item("A")]), page(20, [item("A")])]
