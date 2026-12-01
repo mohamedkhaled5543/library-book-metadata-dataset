@@ -1,0 +1,71 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "LgLvAAAAMAAJ",
+      "etag": "RADOeytVLDs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/LgLvAAAAMAAJ",
+      "volumeInfo": {
+        "title": "An Introduction to the Theory of Numbers",
+        "authors": [
+          "Ivan Niven",
+          "Herbert S. Zuckerman"
+        ],
+        "publishedDate": "1980-06-05",
+        "description": "A completely updated version of this widely used introduction to the subject. Changes in this edition include an easier initial approach, more historical observations, added problems for solution by hand calculator, the multiplicative group module, combinatorial number theory, Dirichlet theorem for special arithmetic progressions, and the application of quadratic field theory to Diophantine equations. Contains over 600 problems.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015015604856"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 356,
+        "printType": "BOOK",
+        "categories": [
+          "Mathematics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.15.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=LgLvAAAAMAAJ&dq=isbn:9780471028512&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=LgLvAAAAMAAJ&dq=isbn:9780471028512&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/An_Introduction_to_the_Theory_of_Numbers.html?hl=&id=LgLvAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=LgLvAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Changes in this edition include an easier initial approach, more historical observations, added problems for solution by hand calculator, the multiplicative group module, combinatorial number theory, Dirichlet theorem for special arithmetic ..."
+      }
+    }
+  ]
+}

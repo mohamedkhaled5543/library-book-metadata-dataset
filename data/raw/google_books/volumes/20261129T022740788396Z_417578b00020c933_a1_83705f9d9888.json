@@ -1,0 +1,79 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "N0FkQgAACAAJ",
+      "etag": "ZcsBFMYf5kA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/N0FkQgAACAAJ",
+      "volumeInfo": {
+        "title": "Introduction to Analysis",
+        "authors": [
+          "Arthur Mattuck"
+        ],
+        "publisher": "Pearson",
+        "publishedDate": "1999",
+        "description": "KEY BENEFIT:This new book is written in a conversational, accessible style, offering a great deal of examples. It gradually ascends in difficulty to help the student avoid sudden changes in difficulty.Discusses analysis from the start of the book, to avoid unnecessary discussion on real numbers beyond what is immediately needed. Includes simplified and meaningful proofs. Features Exercises and Problemsat the end of each chapter as well as Questionsat the end of each section with answers at the end of each chapter. Presents analysis in a unified way as the mathematics based on inequalities, estimations, and approximations.For mathematicians.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0130811327"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780130811325"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Mathematical analysis"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=N0FkQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=N0FkQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=N0FkQgAACAAJ&dq=isbn:9780130811325&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=N0FkQgAACAAJ&dq=isbn:9780130811325&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Introduction_to_Analysis.html?hl=&id=N0FkQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=N0FkQgAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "KEY BENEFIT:This new book is written in a conversational, accessible style, offering a great deal of examples."
+      }
+    }
+  ]
+}

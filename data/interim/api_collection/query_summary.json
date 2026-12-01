@@ -1,0 +1,18 @@
+{
+  "input_readings": 93,
+  "input_courses": 12,
+  "mapping_rows": 98,
+  "unique_queries": 65,
+  "isbn_queries": 60,
+  "title_author_queries": 5,
+  "query_links": 76,
+  "duplicate_queries_avoided": 11,
+  "non_query_readings": 22,
+  "mapping_status_counts": {
+    "book_isbn": 68,
+    "book_title_author": 5,
+    "host_isbn_review": 3,
+    "non_book_without_isbn": 22
+  },
+  "input_sha256": "64f97b986551bad6d8abed13d34c2cd6b7d4bd700f85e2949543576d13dac965"
+}

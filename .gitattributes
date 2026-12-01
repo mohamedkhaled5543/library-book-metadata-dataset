@@ -1,0 +1,4 @@
+data/raw/** -text
+data/final/mit_reading_items.csv -text
+data/interim/api_collection/*.csv -text
+"data/final/library&google data.csv" -text

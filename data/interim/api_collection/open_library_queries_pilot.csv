@@ -1,0 +1,3 @@
+﻿query_id,query_type,query_isbn13,query_title,query_author,status,candidate_count,notes,primary_raw_file,fallback_raw_file
+isbn13:9780262033848,isbn,9780262033848,,,found,1,,data/raw/open_library/isbn/20261129T015516546580Z_fe9ac976b25f485c.json,
+text:93b672d32bce53f4cb0ff017a92325911eea3f5a72d036de72705f7aab377b40,title_author,,Lectures on Modern Convex Optimization,"Nemirovski, Arkadi",candidates_found,1,Search results require later matching review; no automatic acceptance,data/raw/open_library/search/20261129T015519563900Z_368c0c43673a0404.json,

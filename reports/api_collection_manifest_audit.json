@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "primary_raw_snapshots_verified": 277,
+  "source_snapshot_counts": {
+    "Google Books": 71,
+    "MIT": 12,
+    "Open Library": 194
+  },
+  "http_status_counts": {
+    "Google Books: HTTP 200": 70,
+    "Google Books: HTTP 400": 1,
+    "MIT: HTTP 200": 12,
+    "Open Library: HTTP 200": 193,
+    "Open Library: HTTP 404": 1
+  },
+  "non_cacheable_responses_retained": 1,
+  "mit_reading_count": 93,
+  "unified_manifest": "data/raw/MANIFEST.csv",
+  "validated_outputs": {
+    "open_library": {
+      "query_count": 65,
+      "candidate_count": 69,
+      "status_counts": {
+        "candidates_found": 4,
+        "found": 59,
+        "not_found": 2
+      }
+    },
+    "google_books": {
+      "query_count": 65,
+      "candidate_count": 137,
+      "status_counts": {
+        "candidates_found": 64,
+        "not_found": 1
+      },
+      "page_count": 70
+    },
+    "authors": {
+      "unique_keys": 76,
+      "references": 106,
+      "duplicate_lookups_avoided": 30
+    }
+  },
+  "auxiliary_status_counts": {
+    "inventoried": 3,
+    "line_endings_differ": 3
+  },
+  "network_requests": 0
+}

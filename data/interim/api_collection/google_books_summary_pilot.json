@@ -1,0 +1,28 @@
+{
+  "pilot": true,
+  "offline": false,
+  "query_plan_count": 65,
+  "processed_queries": 2,
+  "status_counts": {
+    "candidates_found": 2
+  },
+  "candidate_rows": 2,
+  "page_rows": 2,
+  "queries_with_multiple_pages": 0,
+  "raw_item_rows": 2,
+  "duplicate_volume_occurrences": 0,
+  "identifier_match_status_counts": {
+    "requested_isbn_present": 1,
+    "title_review": 1
+  },
+  "pagination_stop_counts": {
+    "reported_total_reached": 2
+  },
+  "requests": 2,
+  "cache_hits": 0,
+  "new_snapshots": 2,
+  "manifest_hashes_verified": 3,
+  "page_size": 10,
+  "max_pages_per_search": 10,
+  "query_plan_sha256": "7a12c6b9eba9e8298432375228e2ae649dcd1ceb4dd76375d5a73333b5e779a0"
+}

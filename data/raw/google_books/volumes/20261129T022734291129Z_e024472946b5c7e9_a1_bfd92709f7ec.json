@@ -1,0 +1,68 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "KhZWcAAACAAJ",
+      "etag": "dNGIA2pusgs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KhZWcAAACAAJ",
+      "volumeInfo": {
+        "title": "An Introduction to the Theory of Numbers",
+        "authors": [
+          "Ivan Morton Niven",
+          "Herbert S. Zuckerman",
+          "Hugh L. Montgomery"
+        ],
+        "publishedDate": "1991",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "9971513013"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789971513016"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 529,
+        "printType": "BOOK",
+        "categories": [
+          "Number theory"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=KhZWcAAACAAJ&dq=isbn:9789971513016&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=KhZWcAAACAAJ&dq=isbn:9789971513016&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/An_Introduction_to_the_Theory_of_Numbers.html?hl=&id=KhZWcAAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KhZWcAAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

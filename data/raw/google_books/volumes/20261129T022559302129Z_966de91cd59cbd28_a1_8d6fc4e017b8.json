@@ -1,0 +1,75 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "ALiSMgEACAAJ",
+      "etag": "ERavMg4vk1w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ALiSMgEACAAJ",
+      "volumeInfo": {
+        "title": "Elementary Probability Theory with Stochastic Processes",
+        "authors": [
+          "K. L. Chung"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "1974-07-26",
+        "description": "This book provides an elementary introduction to probability theory and its applications. The emphasis is on essential probabilistic reasoning, amply motivated, explained and illustrated with a large number of carefully selected samples. The fourth edition adds material related to mathematical finance, as well as expansions on stable laws and martingales.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0387900969"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780387900964"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 325,
+        "printType": "BOOK",
+        "categories": [
+          "Mathematics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=ALiSMgEACAAJ&dq=isbn:9780387900964&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ALiSMgEACAAJ&dq=isbn:9780387900964&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Elementary_Probability_Theory_with_Stoch.html?hl=&id=ALiSMgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ALiSMgEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book provides an elementary introduction to probability theory and its applications."
+      }
+    }
+  ]
+}
