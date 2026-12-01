@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "MIT": {
+      "raw": 93,
+      "clean": 93,
+      "rejected": 0
+    },
+    "Open Library": {
+      "raw": 69,
+      "clean": 68,
+      "rejected": 1
+    },
+    "Google Books": {
+      "raw": 137,
+      "clean": 124,
+      "rejected": 13
+    }
+  },
+  "decisions": {
+    "Open Library": {
+      "accepted_isbn": 58,
+      "accepted_title_auto": 9,
+      "accepted_manual": 1
+    },
+    "Google Books": {
+      "accepted_isbn": 70,
+      "accepted_title_auto": 43,
+      "accepted_manual": 11
+    }
+  },
+  "rejected_reasons": {
+    "MIT": {},
+    "Open Library": {
+      "duplicate_edition_key_merged_into": 1
+    },
+    "Google Books": {
+      "manual_review_rejected": 7,
+      "low_title_similarity": 4,
+      "duplicate_volume_id_merged_into": 2
+    }
+  },
+  "review_rows": 53
+}

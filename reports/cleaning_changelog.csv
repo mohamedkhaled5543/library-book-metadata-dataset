@@ -1,0 +1,21 @@
+﻿step,source,column,rule,rows_affected,before_example,after_example
+1,MIT,author,collapse repeated whitespace + strip,1,"Cormen, T.H., C.E. Leiserson, R.L. Rivest, and C. Stein","Cormen, T.H., C.E. Leiserson, R.L. Rivest, and C. Stein"
+2,MIT,isbn13,"multi-ISBN cell split: isbn13 = first valid, all kept in isbn13_all",3,9780471257080; 9780471257097,9780471257080
+3,MIT,isbn13,ISBN failed check-digit test -> not used (flag isbn_invalid_count),0,,
+4,MIT,year,year outside 1450..current year -> NaN,0,,
+5,MIT,needs_title_match,book without usable ISBN -> flagged for title fallback,5,title=Lectures on Modern Convex Optimization (isbn13=NaN),needs_title_match=True
+6,MIT,isbn_is_host_publication,article row carrying the ISBN of its host book -> flagged,3,Speed-Up Techniques for Shortest-Path Computations (9783540709176),isbn_is_host_publication=True
+7,MIT,(row),exact duplicate reading item inside the same course -> rejected,0,,
+8,MIT,title_cluster_id,"fuzzy title+author clustering of book rows across courses (kept, not merged)",38,Introduction to Algorithms (6.006-fall-2011),title_cluster_id=1
+9,Open Library,availability_raw,"empty-like token ('', '[]', '{}', 'nan') -> NaN",26,'{}',NaN
+10,Open Library,title,collapse repeated whitespace + strip,2,The  design and analysis of computer algorithms,The design and analysis of computer algorithms
+11,Open Library,isbn13_valid,ISBN-10/13 lists validated; ISBN-10 converted to ISBN-13,69,"[""0262032937""]",9780262033848;9780262533058
+12,Open Library,language_code,two JSON shapes of language -> one ISO-639-1 code,63,"[{""key"":""/languages/eng""}]",en
+13,Open Library,decision,"title similarity: accept>=0.9+author overlap, review>=0.6, else reject (+ manual review overrides)",69,Introduction to Algorithms (sim=1.0),"accepted_isbn | totals={'accepted_isbn': 59, 'accepted_title_auto': 9, 'accepted_manual': 1}"
+14,Open Library,edition_key,"same record returned for 2 queries -> keep best, merge query_ids, link table keeps both",1,isbn13:9780716710448:1 (/books/OL4724734M),duplicate_edition_key_merged_into:isbn13:9780716710455:1
+15,Open Library,possible_duplicate_group,"same query+title+year and shared/no ISBN, different record id -> flagged, kept",2,text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:1 (Elementary probability theory with stochastic p,possible_duplicate_group=1
+16,Google Books,page_count,0 pages is Google's placeholder for 'unknown' -> NaN,56,0,NaN
+17,Google Books,page_count,> 5000 pages implausible -> NaN,0,,
+18,Google Books,decision,"title similarity: accept>=0.9+author overlap, review>=0.6, else reject (+ manual review overrides)",137,"Introduction to Algorithms, third edition (sim=1.0)","accepted_isbn | totals={'accepted_isbn': 70, 'accepted_title_auto': 45, 'accepted_manual': 11, 'rejected': 11}"
+19,Google Books,volume_id,"same record returned for 2 queries -> keep best, merge query_ids, link table keeps both",2,text:fe46baf589bdddec0fc9835d24e1aff2bb889f1d0f2c31b4d3bf5e8dc165266f:F8xTTGX1b8kC (F8xTTGX1b8kC),duplicate_volume_id_merged_into:isbn13:9780898711875:F8xTTGX1b8kC
+20,Google Books,possible_duplicate_group,"same query+title+year and shared/no ISBN, different record id -> flagged, kept",28,isbn13:9780201896831:ddM90AEACAAJ (The Art of Computer Programming),possible_duplicate_group=1
