@@ -13,12 +13,19 @@ class FakeResponse:
         status_code=200,
         url="https://ocw.mit.edu/robots.txt",
         headers=None,
+        content=None,
     ):
-        self.text = text
         self.status_code = status_code
         self.url = url
         self.headers = headers or {}
-        self.content = text.encode("utf-8")
+        if content is None:
+            self.text = text
+            self.content = text.encode("utf-8")
+        else:
+            # Mirror requests: for text/plain without a charset, .text is
+            # decoded as ISO-8859-1, so it may differ from the raw bytes.
+            self.content = content
+            self.text = content.decode("iso-8859-1")
 
     def raise_for_status(self):
         if self.status_code >= 400:
@@ -408,7 +415,7 @@ def test_load_courses_rejects_duplicates_and_invalid_urls(monkeypatch, tmp_path)
         client.load_courses()
 
 
-def test_snapshot_robots_writes_file_and_log_and_runs_when_cached(monkeypatch, tmp_path):
+def test_snapshot_robots_writes_file_and_log(monkeypatch, tmp_path):
     registry = tmp_path / "data" / "course_sources.csv"
     registry.parent.mkdir(parents=True, exist_ok=True)
     registry.write_text(
@@ -473,7 +480,7 @@ def test_snapshot_robots_writes_file_and_log_and_runs_when_cached(monkeypatch, t
 
     monkeypatch.setattr(client.session, "get", fake_get)
 
-    client.run()
+    client.snapshot_robots()
 
     assert fetched_urls == [
         "https://ocw.mit.edu/robots.txt",
@@ -523,3 +530,209 @@ def test_load_manifest_normalizes_backslashes_to_posix(monkeypatch, tmp_path):
     assert len(records) == 1
     assert "\\" not in records[0]["local_path"]
     assert records[0]["local_path"] == "data/raw/mit_pages/6.006.html"
+
+
+# ---------------------------------------------------------------------------
+# Regression tests: cached runs, offline mode, robots.txt original bytes
+# ---------------------------------------------------------------------------
+
+COURSES = [
+    ("6.006", "Algo", "https://ocw.mit.edu/courses/6-006/pages/readings/"),
+    ("6.003", "Signals", "https://live.ocw.mit.edu/courses/6-003/pages/readings/"),
+]
+
+
+def _project(monkeypatch, tmp_path, cached_ids):
+    """Temporary project with a registry, MANIFEST and selected cached pages."""
+    data = tmp_path / "data"
+    raw_dir = data / "raw" / "mit_pages"
+    robots_dir = data / "raw" / "robots"
+    raw_dir.mkdir(parents=True)
+    registry = data / "course_sources.csv"
+    manifest_path = data / "MANIFEST.csv"
+
+    with registry.open("w", encoding="utf-8", newline="") as file:
+        writer = csv.writer(file)
+        writer.writerow(["course_id", "course_title", "source_url"])
+        writer.writerows(COURSES)
+
+    rows = []
+    for cid, title, url in COURSES:
+        if cid not in cached_ids:
+            continue
+        html_file = raw_dir / f"{cid}.html"
+        html_file.write_bytes(b"<html>cached</html>")
+        rows.append({
+            "course_id": cid, "course_title": title, "source_url": url,
+            "final_url": url, "retrieved_at_utc": "",
+            "local_path": f"data/raw/mit_pages/{cid}.html",
+            "sha256": hashlib.sha256(html_file.read_bytes()).hexdigest(),
+            "row_count": "0", "http_status": "200", "notes": "",
+        })
+    with manifest_path.open("w", encoding="utf-8", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=scraper.MANIFEST_FIELDS)
+        writer.writeheader()
+        writer.writerows(rows)
+
+    monkeypatch.setattr(scraper, "PROJECT_ROOT", tmp_path)
+    monkeypatch.setattr(scraper, "COURSE_REGISTRY", registry)
+    monkeypatch.setattr(scraper, "RAW_PAGES_DIR", raw_dir)
+    monkeypatch.setattr(scraper, "MANIFEST_PATH", manifest_path)
+    monkeypatch.setattr(scraper, "ROBOTS_DIR", robots_dir)
+    monkeypatch.setattr(scraper, "ROBOTS_LOG_PATH", robots_dir / "ROBOTS_LOG.csv")
+    return raw_dir, robots_dir
+
+
+def _no_network(*args, **kwargs):
+    raise AssertionError(f"Unexpected network request: {args} {kwargs}")
+
+
+def test_online_run_with_all_pages_cached_makes_no_requests(monkeypatch, tmp_path):
+    _, robots_dir = _project(monkeypatch, tmp_path, {"6.006", "6.003"})
+    client = scraper.EthicalMITScraper()
+    monkeypatch.setattr(client.session, "get", _no_network)
+
+    summary = client.run()
+
+    assert summary == {"courses": 2, "successful": 2, "failed": 0}
+    assert not robots_dir.exists()
+
+
+def test_online_run_fetches_robots_once_only_for_hosts_needing_download(monkeypatch, tmp_path):
+    raw_dir, robots_dir = _project(monkeypatch, tmp_path, {"6.006"})
+    client = scraper.EthicalMITScraper()
+    monkeypatch.setattr(client, "wait_before_request", lambda *a, **kw: None)
+    fetched = []
+
+    def fake_get(url, timeout, **kwargs):
+        fetched.append(url)
+        if url.endswith("/robots.txt"):
+            return FakeResponse(text="User-agent: *\nAllow: /\n", url=url)
+        return FakeResponse(text="<html>new page</html>", url=url)
+
+    monkeypatch.setattr(client.session, "get", fake_get)
+    summary = client.run()
+
+    # ocw.mit.edu (cached course) is not contacted; live.ocw.mit.edu robots.txt
+    # is fetched once and reused for the permission check.
+    assert fetched == [
+        "https://live.ocw.mit.edu/robots.txt",
+        "https://live.ocw.mit.edu/courses/6-003/pages/readings/",
+    ]
+    assert summary["failed"] == 0
+    assert (raw_dir / "6.003.html").exists()
+    assert sorted(p.name for p in robots_dir.iterdir()) == [
+        "ROBOTS_LOG.csv", "live.ocw.mit.edu.txt",
+    ]
+
+
+def test_offline_run_verifies_cache_without_network(monkeypatch, tmp_path):
+    _, robots_dir = _project(monkeypatch, tmp_path, {"6.006", "6.003"})
+    client = scraper.EthicalMITScraper(offline=True)
+    monkeypatch.setattr(client.session, "get", _no_network)
+    monkeypatch.setattr(scraper.requests, "get", _no_network)
+
+    summary = client.run()
+
+    assert summary == {"courses": 2, "successful": 2, "failed": 0}
+    assert not robots_dir.exists()
+
+
+def test_offline_run_reports_missing_page_instead_of_downloading(monkeypatch, tmp_path, capsys):
+    raw_dir, _ = _project(monkeypatch, tmp_path, {"6.006"})
+    client = scraper.EthicalMITScraper(offline=True)
+    monkeypatch.setattr(client.session, "get", _no_network)
+
+    summary = client.run()
+
+    assert summary["failed"] == 1
+    assert not (raw_dir / "6.003.html").exists()
+    assert "[OFFLINE MISSING] 6.003" in capsys.readouterr().out
+
+
+def test_offline_mode_refuses_every_network_entry_point(monkeypatch, tmp_path):
+    _project(monkeypatch, tmp_path, set())
+    client = scraper.EthicalMITScraper(offline=True)
+    monkeypatch.setattr(client.session, "get", _no_network)
+
+    with pytest.raises(scraper.OfflineModeError):
+        client.get_robots_parser("https://ocw.mit.edu/x")
+    with pytest.raises(scraper.OfflineModeError):
+        client.is_allowed("https://ocw.mit.edu/x")
+    with pytest.raises(scraper.OfflineModeError):
+        client.snapshot_robots()
+
+
+def test_main_offline_flag_exits_nonzero_when_cache_incomplete(monkeypatch, tmp_path):
+    _project(monkeypatch, tmp_path, {"6.006"})
+    monkeypatch.setattr(scraper.requests.Session, "get", _no_network)
+
+    with pytest.raises(SystemExit) as exit_info:
+        scraper.main(["--offline"])
+    assert exit_info.value.code == 1
+
+
+def test_main_offline_flag_succeeds_with_complete_cache(monkeypatch, tmp_path):
+    _project(monkeypatch, tmp_path, {"6.006", "6.003"})
+    monkeypatch.setattr(scraper.requests.Session, "get", _no_network)
+
+    scraper.main(["--offline"])  # must not raise
+
+
+ROBOTS_VARIANTS = {
+    "lf": b"User-Agent: *\nDisallow: /private\n# caf\xc3\xa9\n",
+    "crlf": b"User-Agent: *\r\nDisallow: /private\r\n# caf\xc3\xa9\r\n",
+    "cr": b"User-Agent: *\rDisallow: /private\r# caf\xc3\xa9\r",
+    "mixed_no_trailing_newline": b"User-Agent: *\r\nDisallow: /private\n# caf\xc3\xa9",
+}
+
+
+@pytest.mark.parametrize("variant", sorted(ROBOTS_VARIANTS))
+def test_robots_snapshot_preserves_original_bytes_and_hash(monkeypatch, tmp_path, variant):
+    raw = ROBOTS_VARIANTS[variant]
+    _, robots_dir = _project(monkeypatch, tmp_path, set())
+    client = scraper.EthicalMITScraper()
+    monkeypatch.setattr(client, "wait_before_request", lambda *a, **kw: None)
+    monkeypatch.setattr(
+        client.session, "get",
+        lambda url, timeout, **kw: FakeResponse(content=raw, url=url),
+    )
+
+    client.snapshot_robots()
+
+    saved = (robots_dir / "ocw.mit.edu.txt").read_bytes()
+    assert saved == raw
+    with (robots_dir / "ROBOTS_LOG.csv").open(encoding="utf-8", newline="") as file:
+        logged = {row["host"]: row["sha256"] for row in csv.DictReader(file)}
+    assert logged["ocw.mit.edu"] == hashlib.sha256(raw).hexdigest()
+
+    # Rules from the snapshot are reused (no second fetch) and do not depend
+    # on line endings.
+    monkeypatch.setattr(client.session, "get", _no_network)
+    assert client.is_allowed("https://ocw.mit.edu/public")
+    assert not client.is_allowed("https://ocw.mit.edu/private/page")
+
+
+def test_original_hash_differs_per_line_ending_but_rules_match():
+    hashes = {name: scraper.original_sha256(raw) for name, raw in ROBOTS_VARIANTS.items()}
+    assert len(set(hashes.values())) == len(ROBOTS_VARIANTS)
+
+    for name, raw in ROBOTS_VARIANTS.items():
+        assert hashes[name] == hashlib.sha256(raw).hexdigest()
+        assert scraper.robots_rule_lines(raw) == [
+            "User-Agent: *", "Disallow: /private", "# café",
+        ]
+
+
+def test_committed_robots_snapshots_match_documented_hashes():
+    """The committed LF files hash to bc1495...; the 8230d8... value in
+    ROBOTS_LOG.csv is the CRLF form produced by the old text-mode write."""
+    robots_dir = scraper.PROJECT_ROOT / "data" / "raw" / "robots"
+    for host in ("ocw.mit.edu", "www.ocw.mit.edu", "live.ocw.mit.edu"):
+        raw = (robots_dir / f"{host}.txt").read_bytes()
+        assert scraper.original_sha256(raw) == (
+            "bc14953e303dd365bbcf48ed7a552baeb0bf6d03f3c426db7310e649d137a9f6"
+        )
+        assert scraper.original_sha256(raw.replace(b"\n", b"\r\n")) == (
+            "8230d86efa67e974355757980c050b85e584c4d3208381eeffb33f3792dde195"
+        )
