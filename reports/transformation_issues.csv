@@ -1,0 +1,8 @@
+﻿source,record_id,field,raw_value,reason
+Open Library,OL:isbn13:9789024736959:1,author_name,"NATO Advanced Study Institute on ""Performance Limits in Communication Theory and Practice"" (1986 Castelvecchio Pascoli, Italy)",ambiguous_name_order
+Google Books,GB:isbn13:9780201896831:cXzD0QEACAAJ,author_name,"Knuth, Donald Erwin (f. 1938) Knuth",ambiguous_name_order
+Google Books,GB:isbn13:9780073523408:3sCxQgAACAAJ,author_name,"Umesh Vazirani, Algorithms",ambiguous_name_order
+Google Books,GB:isbn13:9780073523408:3sCxQgAACAAJ,author_name,"Christos H. Papadimitriou, Algorithms",ambiguous_name_order
+Google Books,GB:isbn13:9780073523408:3sCxQgAACAAJ,author_name,"Sanjoy Dasgupta, Algorithms",ambiguous_name_order
+Google Books,GB:isbn13:9780201896831:iznC0QEACAAJ,title,"The Art of Computer Programming: Fundamental algorithms, 3rd ed.- v. 2: Seminumerical algorithms, 3rd ed.- v. 3: Sorting and searching, 2nd ed",ambiguous_multiple_editions
+MIT,6.854j-fall-2008:3,author,"Sleator, and Tarjan",ambiguous_name_order
