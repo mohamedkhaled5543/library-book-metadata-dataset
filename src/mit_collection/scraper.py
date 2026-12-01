@@ -1,3 +1,4 @@
+import argparse
 import csv
 import hashlib
 import time
@@ -48,10 +49,55 @@ ROBOTS_LOG_FIELDS = [
 ]
 
 
-class EthicalMITScraper:
-    """Download and cache MIT OCW reading-list pages responsibly."""
+class OfflineModeError(RuntimeError):
+    """Raised when offline mode would otherwise make a network request."""
 
-    def __init__(self):
+
+def original_sha256(raw_bytes):
+    """SHA-256 of the exact bytes received from the server (no decoding,
+    no line-ending normalization). This is the provenance hash."""
+    return hashlib.sha256(raw_bytes).hexdigest()
+
+
+def robots_rule_lines(raw_bytes):
+    """Normalized text view of robots.txt used only for rule parsing.
+
+    robots.txt is UTF-8 (RFC 9309). str.splitlines() treats CRLF, LF and CR
+    the same way, so the parsed rules do not depend on line endings. This
+    view is never hashed or written to disk.
+    """
+    return raw_bytes.decode("utf-8", errors="replace").splitlines()
+
+
+def build_robots_parser(robots_url, status_code, raw_bytes):
+    """Build a RobotFileParser from one robots.txt response.
+
+    404 means no published rules. Any other 4xx/5xx returns None so the
+    caller fails closed.
+    """
+    parser = RobotFileParser()
+    parser.set_url(robots_url)
+
+    if status_code == 404:
+        parser.parse([])
+    elif 200 <= status_code < 300:
+        parser.parse(robots_rule_lines(raw_bytes))
+    else:
+        return None
+
+    return parser
+
+
+class EthicalMITScraper:
+    """Download and cache MIT OCW reading-list pages responsibly.
+
+    offline=True never touches the network: cached pages are verified against
+    data/MANIFEST.csv, robots.txt is not fetched, and uncached pages are
+    reported as missing instead of being downloaded.
+    """
+
+    def __init__(self, offline=False):
+        self.offline = offline
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": USER_AGENT})
 
@@ -62,6 +108,12 @@ class EthicalMITScraper:
         RAW_PAGES_DIR.mkdir(parents=True, exist_ok=True)
         MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
 
+    def _require_online(self, action):
+        """Guard every network entry point."""
+        if self.offline:
+            raise OfflineModeError(
+                f"Offline mode: refusing network request ({action})"
+            )
 
     def wait_before_request(self, host=None, delay_seconds=None):
         """Enforce a global minimum delay and optional crawl-delay."""
@@ -97,6 +149,7 @@ class EthicalMITScraper:
 
         robots_url = f"{scheme}://{host}/robots.txt"
 
+        self._require_online(robots_url)
         self.wait_before_request(host)
 
         try:
@@ -107,14 +160,17 @@ class EthicalMITScraper:
         finally:
             self.last_request_time = time.monotonic()
 
-        parser = RobotFileParser()
-        parser.set_url(robots_url)
+        parser = build_robots_parser(
+            robots_url,
+            response.status_code,
+            response.content,
+        )
 
-        if response.status_code == 404:
-            parser.parse([])
-        else:
+        if parser is None:
             response.raise_for_status()
-            parser.parse(response.text.splitlines())
+            raise requests.HTTPError(
+                f"Unexpected robots.txt status {response.status_code}"
+            )
 
         self.robots_cache[cache_key] = parser
 
@@ -322,6 +378,13 @@ class EthicalMITScraper:
 
             return None
 
+        if self.offline:
+            print(
+                f"[OFFLINE MISSING] {course_id}: no cached page; "
+                "run the online scraper to download it"
+            )
+            return None
+
         print(f"[CHECK] {course_id}: checking robots.txt")
 
         try:
@@ -364,9 +427,20 @@ class EthicalMITScraper:
             return None
 
 
-    def snapshot_robots(self):
-        """Fetch and log robots.txt for each distinct host in course_sources.csv."""
-        courses = self.load_courses()
+    def snapshot_robots(self, courses=None):
+        """Fetch and log robots.txt for each distinct host.
+
+        By default covers every host in course_sources.csv; pass `courses`
+        to limit it to the hosts that are about to be fetched.
+
+        The file on disk and the logged sha256 are the exact response bytes.
+        The same bytes seed the robots cache, so a download in this run is
+        checked against the snapshot that was logged, without a second fetch.
+        """
+        self._require_online("robots.txt snapshot")
+
+        if courses is None:
+            courses = self.load_courses()
         hosts = {}
 
         for course in courses:
@@ -394,10 +468,24 @@ class EthicalMITScraper:
             finally:
                 self.last_request_time = time.monotonic()
 
-            robots_file = ROBOTS_DIR / f"{host}.txt"
-            robots_file.write_text(response.text, encoding="utf-8")
+            raw_bytes = response.content
+            file_hash = original_sha256(raw_bytes)
 
-            file_hash = hashlib.sha256(robots_file.read_bytes()).hexdigest()
+            robots_file = ROBOTS_DIR / f"{host}.txt"
+            # Binary write: no newline translation on any platform.
+            robots_file.write_bytes(raw_bytes)
+
+            if original_sha256(robots_file.read_bytes()) != file_hash:
+                raise OSError(f"robots.txt snapshot changed on write: {robots_file}")
+
+            parser = build_robots_parser(
+                robots_url,
+                response.status_code,
+                raw_bytes,
+            )
+            if parser is not None:
+                scheme = urlparse(robots_url).scheme.lower()
+                self.robots_cache[(scheme, host)] = parser
 
             log_row = {
                 "host": host,
@@ -424,11 +512,30 @@ class EthicalMITScraper:
         return saved
 
 
+    def courses_needing_download(self, courses):
+        """Courses whose page is not cached yet."""
+        return [
+            course
+            for course in courses
+            if not (RAW_PAGES_DIR / f"{course['course_id']}.html").exists()
+        ]
+
     def run(self):
         """Process all registered courses and report failures."""
-        self.snapshot_robots()
         courses = self.load_courses()
         print(f"Courses in registry: {len(courses)}")
+
+        pending = self.courses_needing_download(courses)
+
+        if self.offline:
+            print("[OFFLINE] Verifying cached pages only; no network requests")
+        elif pending:
+            self.snapshot_robots(pending)
+        else:
+            print(
+                "[ROBOTS SKIPPED] All pages are cached; "
+                "nothing to download, so robots.txt is not fetched"
+            )
 
         successful = 0
         failed = 0
@@ -455,10 +562,25 @@ class EthicalMITScraper:
         else:
             print("\nAll registered courses processed successfully.")
 
+        return {"courses": len(courses), "successful": successful, "failed": failed}
 
-def main():
-    scraper = EthicalMITScraper()
-    scraper.run()
+
+def main(argv=None):
+    arg_parser = argparse.ArgumentParser(
+        description="MIT OCW reading-page scraper",
+    )
+    arg_parser.add_argument(
+        "--offline",
+        action="store_true",
+        help="Verify cached pages only; never make network requests",
+    )
+    args = arg_parser.parse_args(argv)
+
+    scraper = EthicalMITScraper(offline=args.offline)
+    summary = scraper.run()
+
+    if args.offline and summary["failed"]:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
