@@ -1,0 +1,514 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 48,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "7YrA0QEACAAJ",
+      "etag": "6KTgaypt8HA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/7YrA0QEACAAJ",
+      "volumeInfo": {
+        "title": "The Art of Computer Programming",
+        "subtitle": "Combinatorial algorithms, Part 2. Vol. 4B",
+        "authors": [
+          "Donald Ervin Knuth"
+        ],
+        "publishedDate": "2023",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201896834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201896831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=7YrA0QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&cd=41&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=7YrA0QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Art_of_Computer_Programming.html?hl=&id=7YrA0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=7YrA0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "at-20QEACAAJ",
+      "etag": "2H2FwHSmj7U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/at-20QEACAAJ",
+      "volumeInfo": {
+        "title": "The Art of Computer Programming",
+        "authors": [
+          "Donald Ervin Kunth"
+        ],
+        "publishedDate": "1998",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201896834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201896831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Elektronik Sayısal Bilgisayarlar-Programlama"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=at-20QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&cd=42&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=at-20QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Art_of_Computer_Programming.html?hl=&id=at-20QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=at-20QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nlS30QEACAAJ",
+      "etag": "jFyV0uj8Xb4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nlS30QEACAAJ",
+      "volumeInfo": {
+        "title": "The Computer Programming, VolI",
+        "authors": [
+          "Donald Ervin Knuth"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201896834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201896831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Elektronik Sayısal Bilgisayarlar- Programlama"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=nlS30QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&cd=43&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=nlS30QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Computer_Programming_VolI.html?hl=&id=nlS30QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nlS30QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "HLC80QEACAAJ",
+      "etag": "Mr3myAxCnTc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/HLC80QEACAAJ",
+      "volumeInfo": {
+        "title": "Fundamental Algorithms",
+        "subtitle": "Volume 1",
+        "authors": [
+          "Donald E. Knuth"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201896834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201896831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=HLC80QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&cd=44&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=HLC80QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamental_Algorithms.html?hl=&id=HLC80QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=HLC80QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6tLB0QEACAAJ",
+      "etag": "M5vVFJIUbK4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6tLB0QEACAAJ",
+      "volumeInfo": {
+        "title": "The Art of Computer Programming",
+        "subtitle": "Seminumerical Algorithms",
+        "authors": [
+          "Knuth, Donald Ervin Knuth"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201896834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201896831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Computer algorithms"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=6tLB0QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&cd=45&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=6tLB0QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Art_of_Computer_Programming.html?hl=&id=6tLB0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6tLB0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "OyO30QEACAAJ",
+      "etag": "bjYmyP54Bsc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/OyO30QEACAAJ",
+      "volumeInfo": {
+        "title": "The Art of Computer Programming: Vol 1. Fundamental Algorithms. 3rd Ed: Fundamental algorithms",
+        "authors": [
+          "Donald Ervin Knuth"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201896834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201896831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Computer algorithms"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=OyO30QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&cd=46&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=OyO30QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Art_of_Computer_Programming_Vol_1_Fu.html?hl=&id=OyO30QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=OyO30QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_Lu60QEACAAJ",
+      "etag": "Y2zkCDqTvPg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_Lu60QEACAAJ",
+      "volumeInfo": {
+        "title": "The art of computer programming : [the classic work newly updated and revised]. 1. Fundamental algorithms : [the classic work newly uptaded and revised]",
+        "authors": [
+          "Donald Ervin Knuth"
+        ],
+        "publishedDate": "2011",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201896834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201896831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_Lu60QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_Lu60QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=_Lu60QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&cd=47&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=_Lu60QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_art_of_computer_programming_the_clas.html?hl=&id=_Lu60QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_Lu60QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ps-50QEACAAJ",
+      "etag": "9wXwfRpzY1o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ps-50QEACAAJ",
+      "volumeInfo": {
+        "title": "The Art of Computer Programming",
+        "subtitle": "Sorting and Searching. 2. Edition",
+        "authors": [
+          "Donald E. Knuth"
+        ],
+        "publishedDate": "1997",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201896834"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201896831"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=ps-50QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&cd=48&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ps-50QEACAAJ&dq=isbn:9780201896831&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Art_of_Computer_Programming.html?hl=&id=ps-50QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ps-50QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

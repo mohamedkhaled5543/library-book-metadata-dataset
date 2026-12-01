@@ -1,0 +1,11 @@
+﻿language,source,distinct_records,record_unit
+English,Open Library,54,distinct edition candidates
+English,Google Books,132,distinct volume candidates
+Unknown,Open Library,4,distinct edition candidates
+Unknown,Google Books,0,distinct volume candidates
+German,Open Library,0,distinct edition candidates
+German,Google Books,1,distinct volume candidates
+Italian,Open Library,0,distinct edition candidates
+Italian,Google Books,1,distinct volume candidates
+Spanish,Open Library,0,distinct edition candidates
+Spanish,Google Books,1,distinct volume candidates

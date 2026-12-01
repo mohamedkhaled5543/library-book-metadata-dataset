@@ -1,0 +1,140 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "VJ1mQgAACAAJ",
+      "etag": "otruibex/Tg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VJ1mQgAACAAJ",
+      "volumeInfo": {
+        "title": "Introduction to the Theory of Computation",
+        "authors": [
+          "Michael Sipser"
+        ],
+        "publisher": "Thomson/Course Technology",
+        "publishedDate": "2006",
+        "description": "\"Intended as an upper-level undergraduate or introductory graduate text in computer science theory,\" this book lucidly covers the key concepts and theorems of the theory of computation. The presentation is remarkably clear; for example, the \"proof idea,\" which offers the reader an intuitive feel for how the proof was constructed, accompanies many of the theorems and a proof. Introduction to the Theory of Computation covers the usual topics for this type of text plus it features a solid section on complexity theory--including an entire chapter on space complexity. The final chapter introduces more advanced topics, such as the discussion of complexity classes associated with probabilistic algorithms.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0619217642"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780619217648"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 437,
+        "printType": "BOOK",
+        "categories": [
+          "Computational complexity"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VJ1mQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VJ1mQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=VJ1mQgAACAAJ&dq=intitle:%22Introduction+to+the+Theory+of+Computation%22+inauthor:%22Michael+Sipser%22&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=VJ1mQgAACAAJ&dq=intitle:%22Introduction+to+the+Theory+of+Computation%22+inauthor:%22Michael+Sipser%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Introduction_to_the_Theory_of_Computatio.html?hl=&id=VJ1mQgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VJ1mQgAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Intended as an upper-level undergraduate or introductory graduate text in computer science theory,&quot; this book lucidly covers the key concepts and theorems of the theory of computation."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "X92NvgEACAAJ",
+      "etag": "KbQ9yhGE4Gc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/X92NvgEACAAJ",
+      "volumeInfo": {
+        "title": "Introduction to the Theory of Computation (third Edition)",
+        "subtitle": "Ji Suan Li Lun Dao Yin (Ying Wen Ban Di 3 Ban)",
+        "authors": [
+          "Michael Sipser"
+        ],
+        "publishedDate": "2018",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "7111602056"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9787111602057"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 458,
+        "printType": "BOOK",
+        "categories": [
+          "Computational complexity"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=X92NvgEACAAJ&dq=intitle:%22Introduction+to+the+Theory+of+Computation%22+inauthor:%22Michael+Sipser%22&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=X92NvgEACAAJ&dq=intitle:%22Introduction+to+the+Theory+of+Computation%22+inauthor:%22Michael+Sipser%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Introduction_to_the_Theory_of_Computatio.html?hl=&id=X92NvgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=X92NvgEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

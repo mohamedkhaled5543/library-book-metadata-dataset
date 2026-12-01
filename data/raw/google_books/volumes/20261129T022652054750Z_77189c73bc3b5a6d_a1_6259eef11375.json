@@ -1,0 +1,77 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "g2750K3PxRYC",
+      "etag": "pIf2tdPUQNA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/g2750K3PxRYC",
+      "volumeInfo": {
+        "title": "Señales y sistemas",
+        "authors": [
+          "Alan V. Oppenheim",
+          "Alan S. Willsky",
+          "S. Hamid Nawab",
+          "Gloria Mata Hernández"
+        ],
+        "publisher": "Pearson Educación",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "970170116X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9789701701164"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 994,
+        "printType": "BOOK",
+        "averageRating": 4,
+        "ratingsCount": 22,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.9.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=g2750K3PxRYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=g2750K3PxRYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com.eg/books?id=g2750K3PxRYC&printsec=frontcover&dq=isbn:9780138147570&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=g2750K3PxRYC&dq=isbn:9780138147570&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Se%C3%B1ales_y_sistemas.html?hl=&id=g2750K3PxRYC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Se%C3%B1ales_y_sistemas-sample-pdf.acsm?id=g2750K3PxRYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=g2750K3PxRYC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

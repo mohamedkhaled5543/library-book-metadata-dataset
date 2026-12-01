@@ -1,0 +1,408 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 6,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "F8xTTGX1b8kC",
+      "etag": "fDCfenqjl50",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F8xTTGX1b8kC",
+      "volumeInfo": {
+        "title": "Data Structures and Network Algorithms",
+        "authors": [
+          "Robert Endre Tarjan"
+        ],
+        "publisher": "SIAM",
+        "publishedDate": "1983-01-01",
+        "description": "This book attempts to provide the reader with a practical understanding and appreciation of the field of graph algorithms.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780898711875"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0898711878"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 133,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.238.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=F8xTTGX1b8kC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=F8xTTGX1b8kC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=F8xTTGX1b8kC&printsec=frontcover&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=F8xTTGX1b8kC&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Data_Structures_and_Network_Algorithms.html?hl=&id=F8xTTGX1b8kC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Data_Structures_and_Network_Algorithms-sample-pdf.acsm?id=F8xTTGX1b8kC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F8xTTGX1b8kC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book attempts to provide the reader with a practical understanding and appreciation of the field of graph algorithms."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ys-ToAEACAAJ",
+      "etag": "vPFbwXDRy4U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ys-ToAEACAAJ",
+      "volumeInfo": {
+        "title": "Data structures and network algorithms",
+        "authors": [
+          "Robert E. Tarjan"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:878754188"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 131,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "it",
+        "previewLink": "http://books.google.com.eg/books?id=ys-ToAEACAAJ&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=ys-ToAEACAAJ&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Data_structures_and_network_algorithms.html?hl=&id=ys-ToAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ys-ToAEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "p35y0AEACAAJ",
+      "etag": "oahpVmwek7E",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/p35y0AEACAAJ",
+      "volumeInfo": {
+        "title": "Data Structures and Network Algorithms",
+        "subtitle": "CBMS Regional Conference at the Worcester Polytechnic Institute (WPI) in June, 1981",
+        "authors": [
+          "Robert Endre Tarjan"
+        ],
+        "publishedDate": "1983",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:729239487"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=p35y0AEACAAJ&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=p35y0AEACAAJ&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Data_Structures_and_Network_Algorithms.html?hl=&id=p35y0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=p35y0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "hdypCAAAQBAJ",
+      "etag": "Xgkj/3Nx8FM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hdypCAAAQBAJ",
+      "volumeInfo": {
+        "title": "Data Structures and Algorithms 2",
+        "subtitle": "Graph Algorithms and NP-Completeness",
+        "authors": [
+          "K. Mehlhorn"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2012-12-06",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783642698972"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3642698972"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 272,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hdypCAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hdypCAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=hdypCAAAQBAJ&printsec=frontcover&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=hdypCAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=hdypCAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3367.1,
+          "currencyCode": "EGP"
+        },
+        "retailPrice": {
+          "amount": 3367.1,
+          "currencyCode": "EGP"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=hdypCAAAQBAJ&rdid=book-hdypCAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3367100000,
+              "currencyCode": "EGP"
+            },
+            "retailPrice": {
+              "amountInMicros": 3367100000,
+              "currencyCode": "EGP"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Data_Structures_and_Algorithms_2-sample-pdf.acsm?id=hdypCAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hdypCAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FQOWtgAACAAJ",
+      "etag": "WFQc8NPoBdI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FQOWtgAACAAJ",
+      "volumeInfo": {
+        "title": "Design and Implementation of Data Structures for Generalized Networks",
+        "authors": [
+          "Agha Iqbal Ali",
+          "Abraham Charnes",
+          "Tiantai Song",
+          "TEXAS UNIV AT AUSTIN CENTER FOR CYBERNETIC STUDIES.",
+          "University of Texas at Austin. Center for Cybernetic Studies"
+        ],
+        "publishedDate": "1984",
+        "description": "The specialization of the simplex algorithm for the solution of generalized network flow problems rests on the fact that a basis for the problem may be represented graphically as a spanning forest in which each component is either a one-tree or a rooted tree. The design of a specialized algorithm for efficient solution of generalized network problems necessarily depends on data structures chosen to represent the basis. This paper presents the design and detailed algorithmic specification of the primal simplex algorithm for such problems. Computational testing to determine the overhead required by generalized network data structures over pure network data structures indicates that generalized network algorithms are on the order of 2.5 to 3.5 times slower than pure network algorithms. Computational testing with generalized network problems with up to 1000 nodes and 7000 arcs establishes the suitability of the data-structures for efficient implementation of primal simplex calculations. Keywords: Linear programming. (Author).",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:13343301"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 29,
+        "printType": "BOOK",
+        "categories": [
+          "Algorithms"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=FQOWtgAACAAJ&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=FQOWtgAACAAJ&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Design_and_Implementation_of_Data_Struct.html?hl=&id=FQOWtgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FQOWtgAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The specialization of the simplex algorithm for the solution of generalized network flow problems rests on the fact that a basis for the problem may be represented graphically as a spanning forest in which each component is either a one ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-1DNAQAACAAJ",
+      "etag": "+2LSSzo4I44",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-1DNAQAACAAJ",
+      "volumeInfo": {
+        "title": "Efficiency of the primal network simplex algorithm for the minimum-cost circulation problem",
+        "authors": [
+          "Robert Endre Tarjan"
+        ],
+        "publishedDate": "1988",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:20173394"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 39,
+        "printType": "BOOK",
+        "categories": [
+          "Algorithms"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=-1DNAQAACAAJ&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=-1DNAQAACAAJ&dq=intitle:%22Data+Structures+and+Network+Algorithms%22+inauthor:%22Robert+Tarjan%22&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Efficiency_of_the_primal_network_simplex.html?hl=&id=-1DNAQAACAAJ"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-1DNAQAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

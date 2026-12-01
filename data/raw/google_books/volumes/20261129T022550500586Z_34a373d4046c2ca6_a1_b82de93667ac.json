@@ -1,0 +1,82 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Nyqlsh_Mw10C",
+      "etag": "fufYLlePwfI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Nyqlsh_Mw10C",
+      "volumeInfo": {
+        "title": "Computer Algorithms",
+        "subtitle": "Introduction to Design and Analysis",
+        "authors": [
+          "Sara Baase"
+        ],
+        "publisher": "Addison Wesley Publishing Company",
+        "publishedDate": "1988",
+        "description": "the design and analysis of algorithms, including an exhaustive array of algorithms and their complexity analyses. Baase emphasizes the development of algorithms through a step-by-step process, rather than merely presenting the end result. Three chapters on modern topics are new to this edition: adversary arguments and selection, dynamic programming, and parallel algorithms.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0201060353"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780201060355"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 436,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 2,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Nyqlsh_Mw10C&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Nyqlsh_Mw10C&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=Nyqlsh_Mw10C&dq=isbn:9780201060355&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=Nyqlsh_Mw10C&dq=isbn:9780201060355&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Computer_Algorithms.html?hl=&id=Nyqlsh_Mw10C"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Nyqlsh_Mw10C&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Three chapters on modern topics are new to this edition: adversary arguments and selection, dynamic programming, and parallel algorithms."
+      }
+    }
+  ]
+}

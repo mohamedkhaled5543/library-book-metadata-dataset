@@ -1,0 +1,80 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "F8xTTGX1b8kC",
+      "etag": "K3bSXj49nL8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/F8xTTGX1b8kC",
+      "volumeInfo": {
+        "title": "Data Structures and Network Algorithms",
+        "authors": [
+          "Robert Endre Tarjan"
+        ],
+        "publisher": "SIAM",
+        "publishedDate": "1983-01-01",
+        "description": "This book attempts to provide the reader with a practical understanding and appreciation of the field of graph algorithms.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780898711875"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0898711878"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 133,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.238.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=F8xTTGX1b8kC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=F8xTTGX1b8kC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.eg/books?id=F8xTTGX1b8kC&printsec=frontcover&dq=isbn:9780898711875&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.eg/books?id=F8xTTGX1b8kC&dq=isbn:9780898711875&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Data_Structures_and_Network_Algorithms.html?hl=&id=F8xTTGX1b8kC"
+      },
+      "saleInfo": {
+        "country": "EG",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "EG",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.eg/books/download/Data_Structures_and_Network_Algorithms-sample-pdf.acsm?id=F8xTTGX1b8kC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=F8xTTGX1b8kC&hl=&as_pt=BOOKS&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book attempts to provide the reader with a practical understanding and appreciation of the field of graph algorithms."
+      }
+    }
+  ]
+}
