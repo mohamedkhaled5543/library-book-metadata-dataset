@@ -1,3 +1,0 @@
-﻿query_id,query_type,query_isbn13,query_title,query_author,status,candidate_count,page_count,raw_item_rows,duplicate_volume_occurrences,first_reported_total,last_reported_total,stop_reason,notes,raw_files
-isbn13:9780262033848,isbn,9780262033848,,,candidates_found,1,1,1,0,1,1,reported_total_reached,,"[""data/raw/google_books/volumes/20261129T022515889120Z_2a0b2741d6cca4f9_a1_4eb85014e281.json""]"
-text:93b672d32bce53f4cb0ff017a92325911eea3f5a72d036de72705f7aab377b40,title_author,,Lectures on Modern Convex Optimization,"Nemirovski, Arkadi",candidates_found,1,1,1,0,1,1,reported_total_reached,,"[""data/raw/google_books/volumes/20261129T022517331368Z_b5e3c38b14359fb1_a1_c95ae5c3f955.json""]"

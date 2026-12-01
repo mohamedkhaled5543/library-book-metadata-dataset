@@ -1,20 +1,8 @@
 {
-  "pilot": false,
-  "offline": true,
-  "query_plan_count": 65,
-  "processed_queries": 65,
-  "status_counts": {
-    "candidates_found": 4,
-    "found": 59,
-    "not_found": 2
-  },
-  "candidate_rows": 69,
-  "author_ref_rows": 106,
-  "unique_author_refs": 76,
-  "requests": 0,
-  "cache_hits": 125,
-  "redirects_observed": 0,
-  "new_snapshots": 0,
-  "manifest_hashes_verified": 118,
-  "query_plan_sha256": "7a12c6b9eba9e8298432375228e2ae649dcd1ceb4dd76375d5a73333b5e779a0"
+  "queries": 65,
+  "candidates": 69,
+  "not_found": 2,
+  "author_references": 106,
+  "unique_authors": 76,
+  "requests_saved_by_author_cache": 30
 }
