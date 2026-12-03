@@ -1,0 +1,64 @@
+﻿reading_id,title,outcome,predicted_book_key,true_book_keys,similarity,author_overlap,tied_with
+6.006-fall-2011:2,Introduction to Algorithms,correct_auto,ISBN:9780262033848,ISBN:9780262033848,1.0,True,0
+6.006-spring-2008:2,Introduction to Algorithms,correct_auto,ISBN:9780262032933,ISBN:9780262032933,1.0,True,0
+6.046j-fall-2005:2,Introduction to Algorithms,correct_auto,ISBN:9780262033848,ISBN:9780262033848,1.0,True,0
+6.046j-fall-2005:9,The Design and Analysis of Computer Algorithms,correct_auto,ISBN:9780201000290,ISBN:9780201000290,1.0,True,0
+6.046j-fall-2005:10,Data Structures and Algorithms,correct_auto,ISBN:9780201000238,ISBN:9780201000238,1.0,True,0
+6.046j-fall-2005:11,Computer Algorithms: Introduction to Design and Analysis,correct_auto,ISBN:9780201060355,ISBN:9780201060355,0.95,True,0
+6.046j-fall-2005:12,Programming Pearls,correct_auto,ISBN:9780201103311,ISBN:9780201103311,1.0,True,0
+6.046j-fall-2005:13,More Programming Pearls: Confessions of a Coder,correct_auto,ISBN:9780201118896,ISBN:9780201118896,0.95,True,0
+6.046j-fall-2005:14,Writing Efficient Programs,correct_auto,ISBN:9780139702518,ISBN:9780139702518,1.0,True,0
+6.046j-fall-2005:15,Algorithmics: Theory and Practice,correct_auto,ISBN:9780130232434,ISBN:9780130232434,0.95,True,0
+6.046j-fall-2005:16,Elementary Probability Theory with Stochastic Processes,not_auto_review,ISBN:9780387900964,ISBN:9780387900964,1.0,True,2
+6.046j-fall-2005:17,Graph Algorithms,correct_auto,ISBN:9780914894216,ISBN:9780914894216,1.0,True,0
+6.046j-fall-2005:18,An Introduction to Probability Theory and Its Applications,correct_auto,ISBN:9780471257097,ISBN:9780471257080;ISBN:9780471257097,1.0,True,0
+6.046j-fall-2005:19,Computers and Intractibility: A Guide to the Theory of NP-Completeness,not_auto_review,ISBN:9780716710448,ISBN:9780716710448,0.9161,True,1
+6.046j-fall-2005:20,Handbook of Algorithms and Data Structures,correct_auto,ISBN:9780201142181,ISBN:9780201142181,1.0,True,0
+6.046j-fall-2005:21,"Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology",correct_auto,ISBN:9780521585194,ISBN:9780521585194,0.95,True,0
+6.046j-fall-2005:22,Fundamentals of Computer Algorithms,correct_auto,ISBN:9780914894223,ISBN:9780914894223,1.0,True,0
+6.046j-fall-2005:23,"Algorithms and Data Structures: Design, Correctness, Analysis",correct_auto,ISBN:9780201417050,ISBN:9780201417050,0.95,True,0
+6.046j-fall-2005:24,The Art of Computer Programming,not_auto_review,ISBN:9780201896831,ISBN:9780201896831;ISBN:9780201896848;ISBN:9780201896855,1.0,True,1
+6.046j-fall-2005:25,Combinatorial Optimization: Networks and Matroids,correct_auto,ISBN:9780030848667,ISBN:9780030848667,0.95,True,0
+6.046j-fall-2005:26,Introduction to Combinatorial Mathematics,correct_auto,ISBN:9780070381247,ISBN:9780070381247,1.0,True,0
+6.046j-fall-2005:27,Introduction to Algorithms: A Creative Approach,correct_auto,ISBN:9780201120370,ISBN:9780201120370,0.95,True,0
+6.046j-fall-2005:28,Data Structures and Algorithms,not_auto_review,ISBN:9780387133027,ISBN:9780387133027;ISBN:9780387136424;ISBN:9783540136415,1.0,True,1
+6.046j-fall-2005:29,An Introduction to the Theory of Numbers,correct_auto,ISBN:9780471028512,ISBN:9780471028512,1.0,True,0
+6.046j-fall-2005:30,Combinatorial Optimization: Algorithms and Complexity,correct_auto,ISBN:9780131524620,ISBN:9780131524620,0.95,True,0
+6.046j-fall-2005:31,Numerical Recipies in C: The Art of Scientific Computing,correct_auto,ISBN:9780521354653,ISBN:9780521354653,0.9289,True,0
+6.046j-fall-2005:32,Combinatorial Algorithms: Theory and Practice,correct_auto,ISBN:9780131524477,ISBN:9780131524477,0.95,True,0
+6.046j-fall-2005:33,Algorithms,correct_auto,ISBN:9780201066739,ISBN:9780201066739,1.0,True,0
+6.046j-fall-2005:34,Introduction to the Theory of Computation,correct_auto,ISBN:9780534947286,ISBN:9780534947286,1.0,True,0
+6.046j-fall-2005:35,Data Structures and Network Algorithms,correct_auto,ISBN:9780898711875,ISBN:9780898711875,1.0,True,0
+res-6-008-spring-2011:2,Digital Signal Processing,correct_auto,ISBN:9780132146357,ISBN:9780132146357,1.0,True,0
+6.003-fall-2011:2,Signals and Systems,not_auto_review,ISBN:9780138097318,ISBN:9780138147570,1.0,True,1
+6.854j-fall-2008:4,Introduction to Algorithms,correct_auto,ISBN:9780262032933,ISBN:9780262032933,1.0,True,0
+6.854j-fall-2008:5,Theory of Linear and Integer Programming,correct_auto,ISBN:9780471982326,ISBN:9780471982326,1.0,True,0
+6.854j-fall-2008:7,Geometric Algorithms and Combinatorial Optimization,not_auto_review,ISBN:9780387567402,ISBN:9780387567402,1.0,False,0
+6.854j-fall-2008:8,Linear Programming,correct_auto,ISBN:9780716715870,ISBN:9780716715870,1.0,True,0
+6.854j-fall-2008:9,Combinatorial Optimization,correct_auto,ISBN:9783540431541,ISBN:9783540431541,1.0,True,0
+6.854j-fall-2008:11,Theory and Algorithms for Linear Optimization: An Interior Point Approach,correct_auto,ISBN:9780471956761,ISBN:9780471956761,0.95,True,0
+6.854j-fall-2008:12,Convex Optimization,correct_auto,ISBN:9780521833783,ISBN:9780521833783,1.0,True,0
+6.854j-fall-2008:14,Approximation Algorithms,correct_auto,ISBN:9783540653677,ISBN:9783540653677,1.0,True,0
+6.854j-fall-2008:15,Approximation Algorithms for NP-Hard Problems,correct_auto,ISBN:9780534949686,ISBN:9780534949686,1.0,True,0
+6.854j-fall-2008:18,Computational Geometry,correct_auto,ISBN:9783540779735,ISBN:9783540779735,1.0,True,0
+6.854j-fall-2008:21,Algorithmic Number Theory,correct_auto,ISBN:9780262024051,ISBN:9780262024051,1.0,True,0
+6.854j-fall-2008:22,"Network Flows: Theory, Algorithms, and Applications",correct_auto,ISBN:9780136175490,ISBN:9780136175490,0.95,True,0
+6.0001-fall-2016:1,Introduction to Computation and Programming Using Python: With Application to Understanding Data Second Edition,correct_auto,ISBN:9780262529624,ISBN:9780262529624,0.95,True,0
+6.100l-fall-2022:1,"Introduction to Computation and Programming Using Python, Third Edition, with Application to Computational Modeling and Understanding Data",not_auto_review,ISBN:9780262529624,ISBN:9780262542364,0.85,True,1
+6.046j-spring-2012:3,Algorithms,correct_auto,ISBN:9780073523408,ISBN:9780073523408,1.0,True,0
+6.046j-spring-2012:4,Algorithm Design,correct_auto,ISBN:9780321295354,ISBN:9780321295354,1.0,True,0
+6.046j-spring-2012:5,Programming Pearls,correct_auto,ISBN:9780201103311,ISBN:9780201103311,1.0,True,0
+6.046j-spring-2012:6,More Programming Pearls: Confessions of a Coder,correct_auto,ISBN:9780201118896,ISBN:9780201118896,0.95,True,0
+6.046j-spring-2012:7,Writing Efficient Programs,correct_auto,ISBN:9780139702518,ISBN:9780139702518,1.0,True,0
+6.046j-spring-2012:8,The Algorithm Design Manual,correct_auto,ISBN:9780387948607,ISBN:9780387948607,1.0,True,0
+6.046j-spring-2012:9,Handbook of Algorithms and Data Structures: Coded in Pascal and C,correct_auto,ISBN:9780201142181,ISBN:9780201142181,0.95,True,0
+6.046j-spring-2012:10,Graph Algorithms,correct_auto,ISBN:9780914894216,ISBN:9780914894216,1.0,True,0
+6.046j-spring-2012:11,Computers and Intractability: A Guide to the Theory of NP-Completeness,not_auto_review,ISBN:9780716710448,ISBN:9780716710455,0.95,True,1
+6.046j-spring-2012:12,"Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology",correct_auto,ISBN:9780521585194,ISBN:9780521585194,0.95,True,0
+6.046j-spring-2012:14,Combinatorial Optimization: Algorithms and Complexity,correct_auto,ISBN:9780131524620,ISBN:9780131524620,0.95,True,0
+6.046j-spring-2012:18,An Introduction to Probability Theory and Its Applications,wrong_auto,ISBN:9780471257097,ISBN:9780471257080,1.0,True,0
+6.046j-spring-2012:19,Introduction to Combinatorial Mathematics,correct_auto,ISBN:9780070381247,ISBN:9780070381247,1.0,True,0
+6.046j-spring-2012:20,An Introduction to the Theory of Numbers,not_auto_review,ISBN:9780471028512,ISBN:9789971513016,1.0,True,1
+res-6-007-spring-2011:2,Signals and Systems,not_auto_review,ISBN:9780138097318,ISBN:9780138097318,1.0,True,1
+6.441-spring-2010:2,Elements of Information Theory,correct_auto,ISBN:9780471241959,ISBN:9780471241959,1.0,True,0
+18.100a-fall-2012:2,Introduction to Analysis,correct_auto,ISBN:9780130811325,ISBN:9780130811325,1.0,True,0

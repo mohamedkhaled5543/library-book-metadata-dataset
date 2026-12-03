@@ -1,0 +1,193 @@
+﻿book_id,source,book_key,anchor_rule,role,merged_into,reason
+GB:isbn13:9780030848667:w_lQAAAAMAAJ,Google Books,ISBN:9780030848667,query_isbn_title_only,representative,,
+OL:isbn13:9780030848667:1,Open Library,ISBN:9780030848667,isbn13_primary,representative,,
+GB:isbn13:9780070381247:Umbm0QEACAAJ,Google Books,ISBN:9780070381247,isbn13_primary,representative,,
+GB:isbn13:9780070381247:tt5QAAAAMAAJ,Google Books,ISBN:9780070381247,query_isbn_title_only,merged_duplicate,GB:isbn13:9780070381247:Umbm0QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:isbn13:9780070381247:1,Open Library,ISBN:9780070381247,isbn13_primary,representative,,
+GB:isbn13:9780073523408:3sCxQgAACAAJ,Google Books,ISBN:9780073523408,isbn13_primary,representative,,
+OL:isbn13:9780073523408:1,Open Library,ISBN:9780073523408,isbn13_primary,representative,,
+GB:isbn13:9780130232434:GH5QAAAAMAAJ,Google Books,ISBN:9780130232434,query_isbn_title_only,representative,,
+OL:isbn13:9780130232434:1,Open Library,ISBN:9780130232434,isbn13_primary,representative,,
+GB:isbn13:9780130811325:N0FkQgAACAAJ,Google Books,ISBN:9780130811325,isbn13_primary,representative,,
+OL:isbn13:9780130811325:1,Open Library,ISBN:9780130811325,isbn13_primary,representative,,
+GB:isbn13:9780131524477:Te9QAAAAMAAJ,Google Books,ISBN:9780131524477,query_isbn_title_only,representative,,
+OL:isbn13:9780131524477:1,Open Library,ISBN:9780131524477,isbn13_primary,representative,,
+GB:isbn13:9780131524620:DvBQAAAAMAAJ,Google Books,ISBN:9780131524620,query_isbn_title_only,representative,,
+OL:isbn13:9780131524620:1,Open Library,ISBN:9780131524620,isbn13_primary,representative,,
+GB:isbn13:9780132146357:vfdSAAAAMAAJ,Google Books,ISBN:9780132146357,query_isbn_title_only,representative,,
+OL:isbn13:9780132146357:1,Open Library,ISBN:9780132146357,isbn13_primary,representative,,
+GB:isbn13:9780136175490:WnZRAAAAMAAJ,Google Books,ISBN:9780136175490,query_isbn_title_only,representative,,
+OL:isbn13:9780136175490:1,Open Library,ISBN:9780136175490,isbn13_primary,representative,,
+GB:isbn13:9780138097318:UQJRAAAAMAAJ,Google Books,ISBN:9780138097318,query_isbn_title_only,representative,,
+OL:isbn13:9780138097318:1,Open Library,ISBN:9780138097318,isbn13_primary,representative,,
+OL:isbn13:9780138147570:1,Open Library,ISBN:9780138147570,isbn13_primary,representative,,
+GB:isbn13:9780139702518:up1QAAAAMAAJ,Google Books,ISBN:9780139702518,query_isbn_title_only,representative,,
+OL:isbn13:9780139702518:1,Open Library,ISBN:9780139702518,isbn13_query_in_record,representative,,
+GB:isbn13:9780201000238:k8pQAAAAMAAJ,Google Books,ISBN:9780201000238,query_isbn_title_only,representative,,
+OL:isbn13:9780201000238:1,Open Library,ISBN:9780201000238,isbn13_primary,representative,,
+GB:isbn13:9780201000290:SJJQAAAAMAAJ,Google Books,ISBN:9780201000290,query_isbn_title_only,representative,,
+OL:isbn13:9780201000290:1,Open Library,ISBN:9780201000290,isbn13_primary,representative,,
+GB:isbn13:9780201060355:Nyqlsh_Mw10C,Google Books,ISBN:9780201060355,isbn13_primary,representative,,
+OL:isbn13:9780201060355:1,Open Library,ISBN:9780201060355,isbn13_primary,representative,,
+GB:isbn13:9780201066739:w6JQAAAAMAAJ,Google Books,ISBN:9780201066739,query_isbn_title_only,representative,,
+OL:isbn13:9780201066739:1,Open Library,ISBN:9780201066739,isbn13_primary,representative,,
+GB:isbn13:9780201103311:sWcPAQAAMAAJ,Google Books,ISBN:9780201103311,query_isbn_title_only,representative,,
+OL:isbn13:9780201103311:1,Open Library,ISBN:9780201103311,isbn13_primary,representative,,
+GB:isbn13:9780201118896:a2AZAQAAIAAJ,Google Books,ISBN:9780201118896,query_isbn_title_only,representative,,
+OL:isbn13:9780201118896:1,Open Library,ISBN:9780201118896,isbn13_primary,representative,,
+GB:isbn13:9780201120370:mJ4ZAQAAIAAJ,Google Books,ISBN:9780201120370,query_isbn_title_only,representative,,
+OL:isbn13:9780201120370:1,Open Library,ISBN:9780201120370,isbn13_primary,representative,,
+GB:isbn13:9780201142181:goJQAAAAMAAJ,Google Books,ISBN:9780201142181,query_isbn_title_only,representative,,
+OL:isbn13:9780201142181:1,Open Library,ISBN:9780201142181,isbn13_primary,representative,,
+GB:isbn13:9780201417050:Zc5QAAAAMAAJ,Google Books,ISBN:9780201417050,query_isbn_title_only,representative,,
+OL:isbn13:9780201417050:1,Open Library,ISBN:9780201417050,isbn13_primary,representative,,
+GB:isbn13:9780201896831:0BC50QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,representative,,
+GB:isbn13:9780201896831:3G_C0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:6TK50QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:7YrA0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:8Ly80QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:JjHA0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:Mqy40QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:OyO30QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:WkfC0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:YoO70QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:_Lu60QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:fki40QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:iznC0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:m5q80QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:nlS30QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:wnC_0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:0WDA0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:10m40QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:4Na90QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:6tLB0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:C3u_0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:GrRa0gEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:I5C_0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:Iru90QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:LMK_0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:MxW80QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:WQPB0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:XAji0AEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:XKW20QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:Zr6-0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:at-20QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:cXzD0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:ddM90AEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:jT-30QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:ps-50QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:pzjC0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:qpm90QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:sF3A0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:yNa30QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:ywe30QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:h4T9zgEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:Fbe60QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:HLC80QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:JnPB0QEACAAJ,Google Books,ISBN:9780201896831,isbn13_primary,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:UALvAAAAMAAJ,Google Books,ISBN:9780201896831,query_isbn_title_only,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:um0eAQAAIAAJ,Google Books,ISBN:9780201896831,query_isbn_title_only,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780201896831:kmtotQEACAAJ,Google Books,ISBN:9780201896831,query_isbn_title_only,merged_duplicate,GB:isbn13:9780201896831:0BC50QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:isbn13:9780201896831:1,Open Library,ISBN:9780201896831,isbn13_primary,representative,,
+GB:isbn13:9780201896848:VM6_wAEACAAJ,Google Books,ISBN:9780201896848,isbn13_primary,representative,,
+GB:isbn13:9780201896848:mSDx0QEACAAJ,Google Books,ISBN:9780201896848,isbn13_primary,merged_duplicate,GB:isbn13:9780201896848:VM6_wAEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:isbn13:9780201896848:1,Open Library,ISBN:9780201896848,isbn13_query_in_record,representative,,
+GB:isbn13:9780201896855:WYRL0QEACAAJ,Google Books,ISBN:9780201896855,isbn13_primary,representative,,
+GB:isbn13:9780201896855:VggpAQAAMAAJ,Google Books,ISBN:9780201896855,query_isbn_title_only,merged_duplicate,GB:isbn13:9780201896855:WYRL0QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:isbn13:9780201896855:1,Open Library,ISBN:9780201896855,isbn13_primary,representative,,
+GB:isbn13:9780262024051:iJx1lP9ZcIkC,Google Books,ISBN:9780262024051,isbn13_primary,representative,,
+OL:isbn13:9780262024051:1,Open Library,ISBN:9780262024051,isbn13_primary,representative,,
+GB:isbn13:9780262032933:NLngYyWFl_YC,Google Books,ISBN:9780262032933,isbn13_primary,representative,,
+OL:isbn13:9780262032933:1,Open Library,ISBN:9780262032933,isbn13_primary,representative,,
+GB:isbn13:9780262033848:i-bUBQAAQBAJ,Google Books,ISBN:9780262033848,isbn13_primary,representative,,
+OL:isbn13:9780262033848:1,Open Library,ISBN:9780262033848,isbn13_query_in_record,representative,,
+GB:isbn13:9780262529624:KabKDAAAQBAJ,Google Books,ISBN:9780262529624,isbn13_primary,representative,,
+GB:isbn13:9780262542364:IF4NEAAAQBAJ,Google Books,ISBN:9780262542364,isbn13_primary,representative,,
+OL:isbn13:9780262542364:1,Open Library,ISBN:9780262542364,isbn13_primary,representative,,
+GB:isbn13:9780321295354:OiGhQgAACAAJ,Google Books,ISBN:9780321295354,isbn13_primary,representative,,
+OL:isbn13:9780321295354:1,Open Library,ISBN:9780321295354,isbn13_primary,representative,,
+OL:text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d:2,Open Library,ISBN:9780357670583,isbn13_first_of_many,representative,,
+GB:isbn13:9780387133027:1O6NzgEACAAJ,Google Books,ISBN:9780387133027,isbn13_primary,representative,,
+GB:isbn13:9780387133027:1Puf0QEACAAJ,Google Books,ISBN:9780387133027,isbn13_primary,merged_duplicate,GB:isbn13:9780387133027:1O6NzgEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780387133027:F3XjswEACAAJ,Google Books,ISBN:9780387133027,query_isbn_title_only,merged_duplicate,GB:isbn13:9780387133027:1O6NzgEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:isbn13:9780387133027:1,Open Library,ISBN:9780387133027,isbn13_primary,representative,,
+GB:isbn13:9780387136424:DMcgAQAAIAAJ,Google Books,ISBN:9780387136424,query_isbn_title_only,representative,,
+OL:isbn13:9780387136424:1,Open Library,ISBN:9780387136424,isbn13_primary,representative,,
+OL:isbn13:9780387567402:1,Open Library,ISBN:9780387567402,isbn13_query_in_record,representative,,
+GB:isbn13:9780387900964:ALiSMgEACAAJ,Google Books,ISBN:9780387900964,isbn13_primary,representative,,
+OL:isbn13:9780387900964:1,Open Library,ISBN:9780387900964,isbn13_primary,representative,,
+OL:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:1,Open Library,ISBN:9780387900964,isbn13_first_of_many,merged_duplicate,OL:isbn13:9780387900964:1,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:2,Open Library,ISBN:9780387901596,isbn13_primary,representative,,
+GB:isbn13:9780387948607:TrXd-gxPhVYC,Google Books,ISBN:9780387948607,isbn13_primary,representative,,
+OL:isbn13:9780387948607:1,Open Library,ISBN:9780387948607,isbn13_primary,representative,,
+GB:isbn13:9780471028512:LgLvAAAAMAAJ,Google Books,ISBN:9780471028512,query_isbn_title_only,representative,,
+OL:isbn13:9780471028512:1,Open Library,ISBN:9780471028512,isbn13_primary,representative,,
+GB:isbn13:9780471241959:j0DBDwAAQBAJ,Google Books,ISBN:9780471241959,isbn13_primary,representative,,
+OL:isbn13:9780471241959:1,Open Library,ISBN:9780471241959,isbn13_primary,representative,,
+GB:isbn13:9780471257080:OARE0QEACAAJ,Google Books,ISBN:9780471257080,isbn13_primary,representative,,
+GB:isbn13:9780471257080:ZfFQAAAAMAAJ,Google Books,ISBN:9780471257080,query_isbn_title_only,merged_duplicate,GB:isbn13:9780471257080:OARE0QEACAAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:isbn13:9780471257080:1,Open Library,ISBN:9780471257080,isbn13_primary,representative,,
+GB:isbn13:9780471257097:rxadEAAAQBAJ,Google Books,ISBN:9780471257097,isbn13_primary,representative,,
+GB:isbn13:9780471257097:zoG60QEACAAJ,Google Books,ISBN:9780471257097,isbn13_primary,merged_duplicate,GB:isbn13:9780471257097:rxadEAAAQBAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780471257097:L_RNAAAAMAAJ,Google Books,ISBN:9780471257097,query_isbn_title_only,merged_duplicate,GB:isbn13:9780471257097:rxadEAAAQBAJ,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:isbn13:9780471257097:1,Open Library,ISBN:9780471257097,isbn13_primary,representative,,
+GB:isbn13:9780471956761:4_EYAQAAIAAJ,Google Books,ISBN:9780471956761,query_isbn_title_only,representative,,
+OL:isbn13:9780471956761:1,Open Library,ISBN:9780471956761,isbn13_primary,representative,,
+GB:isbn13:9780471982326:zEzW5mhppB8C,Google Books,ISBN:9780471982326,isbn13_primary,representative,,
+OL:isbn13:9780471982326:1,Open Library,ISBN:9780471982326,isbn13_primary,representative,,
+GB:text:d30fa8cdcc95f6d255e07b977fbd265c875faa5d8c9ca974984bae3d04e0efa4:MTuoAAAAQBAJ,Google Books,ISBN:9780486143668,isbn13_primary,representative,,
+GB:isbn13:9780521354653:QZe10AEACAAJ,Google Books,ISBN:9780521354653,isbn13_primary,representative,,
+OL:isbn13:9780521354653:1,Open Library,ISBN:9780521354653,isbn13_primary,representative,,
+GB:isbn13:9780521585194:Ofw5w1yuD8kC,Google Books,ISBN:9780521585194,isbn13_primary,representative,,
+OL:isbn13:9780521585194:1,Open Library,ISBN:9780521585194,isbn13_primary,representative,,
+GB:isbn13:9780521833783:mYm0bLd3fcoC,Google Books,ISBN:9780521833783,isbn13_primary,representative,,
+OL:isbn13:9780521833783:1,Open Library,ISBN:9780521833783,isbn13_primary,representative,,
+GB:isbn13:9780534947286:cXcpAQAAMAAJ,Google Books,ISBN:9780534947286,query_isbn_title_only,representative,,
+OL:isbn13:9780534947286:1,Open Library,ISBN:9780534947286,isbn13_primary,representative,,
+OL:text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d:3,Open Library,ISBN:9780534947286,isbn13_first_of_many,merged_duplicate,OL:isbn13:9780534947286:1,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780534949686:E2VRAAAAMAAJ,Google Books,ISBN:9780534949686,query_isbn_title_only,representative,,
+OL:isbn13:9780534949686:1,Open Library,ISBN:9780534949686,isbn13_primary,representative,,
+OL:text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d:1,Open Library,ISBN:9780534950972,isbn13_primary,representative,,
+GB:text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d:VJ1mQgAACAAJ,Google Books,ISBN:9780619217648,isbn13_primary,representative,,
+OL:text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d:5,Open Library,ISBN:9780619217648,isbn13_primary,representative,,
+GB:isbn13:9780716710448:fjxGAQAAIAAJ,Google Books,ISBN:9780716710448,query_isbn_title_only,representative,,
+OL:isbn13:9780716710455:1,Open Library,ISBN:9780716710455,isbn13_query_in_record,representative,,
+GB:isbn13:9780716715870:DN20_tW_BV0C,Google Books,ISBN:9780716715870,isbn13_primary,representative,,
+OL:isbn13:9780716715870:1,Open Library,ISBN:9780716715870,isbn13_query_in_record,representative,,
+GB:isbn13:9780898711875:F8xTTGX1b8kC,Google Books,ISBN:9780898711875,isbn13_primary,representative,,
+GB:text:fe46baf589bdddec0fc9835d24e1aff2bb889f1d0f2c31b4d3bf5e8dc165266f:ys-ToAEACAAJ,Google Books,ISBN:9780898711875,no_isbn_title_year_same_query,merged_duplicate,GB:isbn13:9780898711875:F8xTTGX1b8kC,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:text:fe46baf589bdddec0fc9835d24e1aff2bb889f1d0f2c31b4d3bf5e8dc165266f:p35y0AEACAAJ,Google Books,ISBN:9780898711875,no_isbn_title_year_same_query,merged_duplicate,GB:isbn13:9780898711875:F8xTTGX1b8kC,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:isbn13:9780898711875:1,Open Library,ISBN:9780898711875,isbn13_primary,representative,,
+OL:text:fe46baf589bdddec0fc9835d24e1aff2bb889f1d0f2c31b4d3bf5e8dc165266f:1,Open Library,ISBN:9780898711875,isbn13_primary,merged_duplicate,OL:isbn13:9780898711875:1,same anchor ISBN-13 and same source (duplicate listing of one book)
+OL:text:fe46baf589bdddec0fc9835d24e1aff2bb889f1d0f2c31b4d3bf5e8dc165266f:2,Open Library,ISBN:9780898711875,isbn13_primary,merged_duplicate,OL:isbn13:9780898711875:1,same anchor ISBN-13 and same source (duplicate listing of one book)
+GB:isbn13:9780898712032:sJ3mBHTU55QC,Google Books,ISBN:9780898712032,isbn13_primary,representative,,
+OL:isbn13:9780898712032:1,Open Library,ISBN:9780898712032,isbn13_primary,representative,,
+GB:text:93b672d32bce53f4cb0ff017a92325911eea3f5a72d036de72705f7aab377b40:kCksvznHS6oC,Google Books,ISBN:9780898714913,isbn13_primary,representative,,
+OL:text:93b672d32bce53f4cb0ff017a92325911eea3f5a72d036de72705f7aab377b40:1,Open Library,ISBN:9780898714913,isbn13_primary,representative,,
+GB:isbn13:9780914894216:adtQAAAAMAAJ,Google Books,ISBN:9780914894216,query_isbn_title_only,representative,,
+OL:isbn13:9780914894216:1,Open Library,ISBN:9780914894216,isbn13_primary,representative,,
+GB:isbn13:9780914894223:x5dQAAAAMAAJ,Google Books,ISBN:9780914894223,query_isbn_title_only,representative,,
+OL:isbn13:9780914894223:1,Open Library,ISBN:9780914894223,isbn13_primary,representative,,
+OL:text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d:4,Open Library,ISBN:9781133187813,isbn13_primary,representative,,
+GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:iwwmswEACAAJ,Google Books,ISBN:9781468495140,isbn13_primary,representative,,
+GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:JUUGCAAAQBAJ,Google Books,ISBN:9781475739732,isbn13_primary,representative,,
+GB:isbn13:9780387133027:hMYgAQAAIAAJ,Google Books,ISBN:9783540133025,isbn13_primary,representative,,
+GB:isbn13:9783540136415:SNhQAAAAMAAJ,Google Books,ISBN:9783540136415,query_isbn_title_only,representative,,
+OL:isbn13:9783540136415:1,Open Library,ISBN:9783540136415,isbn13_primary,representative,,
+GB:isbn13:9783540431541:qkawQgAACAAJ,Google Books,ISBN:9783540431541,isbn13_primary,representative,,
+OL:isbn13:9783540431541:1,Open Library,ISBN:9783540431541,isbn13_primary,representative,,
+GB:isbn13:9783540653677:EILqAmzKgYIC,Google Books,ISBN:9783540653677,isbn13_primary,representative,,
+OL:isbn13:9783540653677:1,Open Library,ISBN:9783540653677,isbn13_primary,representative,,
+GB:isbn13:9783540709176:byesH9oM2mIC,Google Books,ISBN:9783540709176,isbn13_primary,representative,,
+OL:isbn13:9783540709176:1,Open Library,ISBN:9783540709176,isbn13_primary,representative,,
+GB:isbn13:9783540779735:tkyG8W2163YC,Google Books,ISBN:9783540779735,isbn13_primary,representative,,
+OL:isbn13:9783540779735:1,Open Library,ISBN:9783540779735,isbn13_primary,representative,,
+GB:text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d:X92NvgEACAAJ,Google Books,ISBN:9787111602057,isbn13_primary,representative,,
+GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:KeADfAEACAAJ,Google Books,ISBN:9787510004629,isbn13_primary,representative,,
+GB:isbn13:9789024736959:FdG-AAAAIAAJ,Google Books,ISBN:9789024736959,query_isbn_title_only,representative,,
+OL:isbn13:9789024736959:1,Open Library,ISBN:9789024736959,isbn13_primary,representative,,
+GB:isbn13:9780138147570:g2750K3PxRYC,Google Books,ISBN:9789701701164,isbn13_primary,representative,,
+GB:isbn13:9789971513016:KhZWcAAACAAJ,Google Books,ISBN:9789971513016,isbn13_primary,representative,,
+OL:isbn13:9789971513016:1,Open Library,ISBN:9789971513016,isbn13_primary,representative,,
+GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:LBK2uQEACAAJ,Google Books,NOISBN:GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:LBK2uQEACAAJ,no_isbn_own_row,representative,,
+GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:vgqp0QEACAAJ,Google Books,NOISBN:GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:vgqp0QEACAAJ,no_isbn_own_row,representative,,
