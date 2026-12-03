@@ -1,15 +1,3 @@
-"""Pure functions for Person 5 (Integration). No file I/O here, so every rule is unit-testable.
-
-Two merges, each audited before/after:
-  A. Open Library candidates  +  Google Books candidates  -> one row per book (edition level)
-  B. MIT reading items        +  books                    -> reading_item <-> book links
-
-Identity rules (see reports/integration_report.md):
-  * the book key is an ISBN-13 that passed the check-digit test, never a raw string
-  * records are NOT chained through shared ISBNs (Knuth's 4 ISBNs would collapse 50 records into one blob);
-    every record gets exactly one anchor ISBN, and records with the same anchor are one book
-  * a reading item is joined to a book by ISBN first; title + author is only a fallback and is labelled as such
-"""
 from __future__ import annotations
 
 from collections import defaultdict
