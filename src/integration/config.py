@@ -1,4 +1,3 @@
-"""Person 5 uses only local interim data; nothing in data/raw, data/final or data/rejected is touched."""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
