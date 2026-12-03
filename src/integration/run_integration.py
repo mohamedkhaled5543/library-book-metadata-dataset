@@ -1,7 +1,3 @@
-"""Person 5: python -m src.integration.run_integration (offline; reads data/interim only, writes data/interim/integration).
-
-Nothing in data/raw, data/rejected or data/final is modified. Figures/report go to reports/.
-"""
 from __future__ import annotations
 
 import csv
