@@ -1,1 +1,416 @@
-2026-12-05T07:51:16 UTC | INFO | pipeline | test ok
+2026-12-05T10:53:41 UTC | INFO | pipeline | pipeline started (offline, as_of_utc_date=2026-12-01)
+2026-12-05T10:53:41 UTC | INFO | pipeline | raw check OK: 277 files match their sha256
+2026-12-05T10:53:41 UTC | INFO | pipeline | START MIT scraper (cache only): -m src.mit_collection.scraper --offline
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Courses in registry: 12
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [OFFLINE] Verifying cached pages only; no network requests
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.006-fall-2011: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.006-spring-2008: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.046j-fall-2005: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] res-6-008-spring-2011: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.003-fall-2011: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.854j-fall-2008: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.0001-fall-2016: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.100l-fall-2022: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.046j-spring-2012: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] res-6-007-spring-2011: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 6.441-spring-2010: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [CACHE VERIFIED] 18.100a-fall-2012: SHA-256 matches
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | ========================================
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | SCRAPING SUMMARY
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | ========================================
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Courses registered: 12
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Successful: 12
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Failed or blocked: 0
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | All registered courses processed successfully.
+2026-12-05T10:53:41 UTC | INFO | pipeline | DONE  MIT scraper (cache only) (0.2s)
+2026-12-05T10:53:41 UTC | INFO | pipeline | START MIT citation parser: -m src.mit_collection.parser
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Courses to parse: 12
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.006-fall-2011: 1 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.006-spring-2008: 4 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.046j-fall-2005: 30 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] res-6-008-spring-2011: 1 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.003-fall-2011: 1 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.854j-fall-2008: 17 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.0001-fall-2016: 1 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.100l-fall-2022: 1 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.046j-spring-2012: 18 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] res-6-007-spring-2011: 1 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 6.441-spring-2010: 17 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [PARSED] 18.100a-fall-2012: 1 record(s)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [MANIFEST UPDATED] 12 course counts synchronized
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | [MANIFEST TOTAL] 93
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | =============================================
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | MIT COLLECTION PARSING SUMMARY
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | =============================================
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Courses processed: 12
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Total records: 93
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Records with author: 93
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Records with title: 93
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Records with edition: 14
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Records with year: 90
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Records with raw ISBN: 66
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Records with valid ISBN-13: 66
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Records needing review: 7
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Automatically parsed records: 86
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Parsed output: data/raw/reading_items/mit_reading_items_parsed.csv
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Final output: data/final/mit_reading_items.csv (93 rows)
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Review report: reports/mit_manual_review.csv
+2026-12-05T10:53:41 UTC | INFO | pipeline | DONE  MIT citation parser (0.6s)
+2026-12-05T10:53:41 UTC | INFO | pipeline | START API query plan: -m src.api_collection.prepare_queries
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | MIT readings: 93
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Unique queries: 65
+2026-12-05T10:53:41 UTC | INFO | pipeline |   | Reading mappings: 98
+2026-12-05T10:53:41 UTC | INFO | pipeline | DONE  API query plan (0.1s)
+2026-12-05T10:53:41 UTC | INFO | pipeline | START Open Library (cache only): -m src.api_collection.open_library --offline
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262033848 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262032933 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540709176 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201000290 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201000238 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201060355 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201103311 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201118896 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780139702518 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780130232434 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387900964 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780914894216 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471257080 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471257097 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780716710448 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201142181 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780521585194 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780914894223 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201417050 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201896831 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201896848 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201896855 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780030848667 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780070381247 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201120370 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387133027 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540136415 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387136424 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471028512 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780131524620 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780521354653 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780131524477 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201066739 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780534947286 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780898711875 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780132146357 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780138147570 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471982326 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387567402 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780716715870 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540431541 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471956761 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780521833783 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:93b672d32bce53f4cb0ff017a92325911eea3f5a72d036de72705f7aab377b40 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540653677 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780534949686 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540779735 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780898712032 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262024051 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780136175490 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262529624 : 0 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262542364 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780073523408 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780321295354 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387948607 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780716710455 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:d30fa8cdcc95f6d255e07b977fbd265c875faa5d8c9ca974984bae3d04e0efa4 : 0 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d : 5 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:fe46baf589bdddec0fc9835d24e1aff2bb889f1d0f2c31b4d3bf5e8dc165266f : 2 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162 : 2 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9789971513016 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780138097318 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471241959 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9789024736959 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780130811325 : 1 candidates
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | {
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "queries": 65,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "candidates": 69,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "not_found": 2,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "author_references": 106,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "unique_authors": 76,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "requests_saved_by_author_cache": 30
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | }
+2026-12-05T10:53:42 UTC | INFO | pipeline | DONE  Open Library (cache only) (0.2s)
+2026-12-05T10:53:42 UTC | INFO | pipeline | START Google Books (cache only): -m src.api_collection.google_books --offline
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262033848 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262032933 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540709176 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201000290 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201000238 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201060355 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201103311 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201118896 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780139702518 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780130232434 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387900964 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780914894216 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471257080 : 2 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471257097 : 3 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780716710448 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201142181 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780521585194 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780914894223 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201417050 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201896831 : 47 candidates, 5 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201896848 : 3 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201896855 : 2 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780030848667 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780070381247 : 2 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201120370 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387133027 : 4 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540136415 : 2 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387136424 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471028512 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780131524620 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780521354653 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780131524477 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780201066739 : 2 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780534947286 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780898711875 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780132146357 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780138147570 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471982326 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387567402 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780716715870 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540431541 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471956761 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780521833783 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:93b672d32bce53f4cb0ff017a92325911eea3f5a72d036de72705f7aab377b40 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540653677 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780534949686 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9783540779735 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780898712032 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262024051 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780136175490 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262529624 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780262542364 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780073523408 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780321295354 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780387948607 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780716710455 : 0 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:d30fa8cdcc95f6d255e07b977fbd265c875faa5d8c9ca974984bae3d04e0efa4 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:0fccebaad40708d8f36971654178a648bf23fb1291d8b95e1cc17b02bca36c9d : 2 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:fe46baf589bdddec0fc9835d24e1aff2bb889f1d0f2c31b4d3bf5e8dc165266f : 6 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162 : 10 candidates, 2 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9789971513016 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780138097318 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780471241959 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9789024736959 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | isbn13:9780130811325 : 1 candidates, 1 pages
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | {
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "queries": 65,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "candidates": 137,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "pages": 70,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "not_found": 1,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "raw_items": 138,
+2026-12-05T10:53:42 UTC | INFO | pipeline |   |   "pagination_duplicates": 1
+2026-12-05T10:53:42 UTC | INFO | pipeline |   | }
+2026-12-05T10:53:42 UTC | INFO | pipeline | DONE  Google Books (cache only) (0.2s)
+2026-12-05T10:53:42 UTC | INFO | pipeline | START Cleaning: -m src.cleaning.run_cleaning
+2026-12-05T10:53:44 UTC | INFO | pipeline |   | 2026-12-05T10:53:43Z INFO MIT: raw=93 clean=93 rejected=0
+2026-12-05T10:53:44 UTC | INFO | pipeline |   | 2026-12-05T10:53:43Z INFO Open Library: raw=69 clean=68 rejected=1
+2026-12-05T10:53:44 UTC | INFO | pipeline |   | 2026-12-05T10:53:43Z INFO Google Books: raw=137 clean=124 rejected=13
+2026-12-05T10:53:44 UTC | INFO | pipeline |   | 2026-12-05T10:53:44Z INFO done: {'MIT': {'raw': 93, 'clean': 93, 'rejected': 0}, 'Open Library': {'raw': 69, 'clean': 68, 'rejected': 1}, 'Google Books': {'raw': 137, 'clean': 124, 'rejected': 13}}
+2026-12-05T10:53:44 UTC | INFO | pipeline | DONE  Cleaning (2.0s)
+2026-12-05T10:53:44 UTC | INFO | pipeline | START Transformation: -m src.transformation.run_transformation --as-of 2026-12-01
+2026-12-05T10:53:45 UTC | INFO | pipeline |   | {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "status": "PASS",
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "as_of_utc_date": "2026-12-01",
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "network_requests": 0,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "input_readings": 93,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "books": 192,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "books_by_source": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "Google Books": 124,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "Open Library": 68
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "record_levels": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "edition": 58,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "volume": 124,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "work_search": 10
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "books_authors": 262,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "books_categories": 701,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "books_identifiers": 324,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "book_dates": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "missing": 1,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "valid": 191
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "book_date_precisions": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "day": 40,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "missing": 1,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "month": 3,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "year": 148
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "date_basis": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "first_publish_year": 10,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "missing": 1,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "publication_date_raw": 58,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "published_date_raw": 123
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "reading_dates": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "missing": 3,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "valid": 90
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "invalid_dates": 0,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "book_edition_status": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "ambiguous_multiple_editions": 1,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "extracted": 6,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "not_stated": 185
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "reading_edition_status": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "extracted": 14,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "not_stated": 79
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "author_name_status": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "ambiguous_name_order": 5,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "as_given": 253,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "reordered": 1,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "reordered_repeated_family": 3
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "reading_author_name_status": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "ambiguous_name_order": 1,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "as_given": 2,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "citation_first_author_reordered": 42,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "reordered": 48
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "identifier_status": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "not_isbn": 38,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "valid_isbn": 286
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "books_with_multiple_isbns": 9,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "books_without_authors": 8,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "books_without_categories": 36,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "issues": {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "ambiguous_multiple_editions": 1,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     "ambiguous_name_order": 6
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "valid_book_years": 191,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "publication_year_min": 1957,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "publication_year_max": 2023,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   "histogram_bins": [
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_from": 1950,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_to": 1959,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "records": 1
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_from": 1960,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_to": 1969,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "records": 5
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_from": 1970,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_to": 1979,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "records": 24
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_from": 1980,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_to": 1989,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "records": 47
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_from": 1990,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_to": 1999,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "records": 62
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_from": 2000,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_to": 2009,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "records": 32
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_from": 2010,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_to": 2019,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "records": 15
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     },
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     {
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_from": 2020,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "year_to": 2029,
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |       "records": 5
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |     }
+2026-12-05T10:53:45 UTC | INFO | pipeline |   |   ]
+2026-12-05T10:53:45 UTC | INFO | pipeline |   | }
+2026-12-05T10:53:45 UTC | INFO | pipeline |   | PASS: dates, editions, source row preservation, child-table keys, ISBNs, provenance and histogram
+2026-12-05T10:53:45 UTC | INFO | pipeline | DONE  Transformation (1.0s)
+2026-12-05T10:53:45 UTC | INFO | pipeline | START Integration: -m src.integration.run_integration
+2026-12-05T10:53:47 UTC | INFO | pipeline |   |                                                merge          left_name     right_name  left_input_rows  right_input_rows  left_keys  right_keys  matched  left_only  right_only  result_rows  expected_rows
+2026-12-05T10:53:47 UTC | INFO | pipeline |   | 0        A: Open Library x Google Books (book level)       Open Library   Google Books               68               124         64          68       57          7          11           75             75
+2026-12-05T10:53:47 UTC | INFO | pipeline |   | 1  B: MIT reading items x books (reading item level)  MIT reading items  Book entities               93                75         93          75       67         26          17           72             72
+2026-12-05T10:53:47 UTC | INFO | pipeline | DONE  Integration (2.5s)
+2026-12-05T10:53:47 UTC | INFO | pipeline | START Final tables: -m src.publish_final
+2026-12-05T10:53:48 UTC | INFO | pipeline |   | {'books': 75, 'books_authors': 154, 'books_categories': 647}
+2026-12-05T10:53:48 UTC | INFO | pipeline |   | INFO:publish_final:wrote data/final/books.csv (75 rows)
+2026-12-05T10:53:48 UTC | INFO | pipeline |   | INFO:publish_final:wrote data/final/books_authors.csv (154 rows)
+2026-12-05T10:53:48 UTC | INFO | pipeline |   | INFO:publish_final:wrote data/final/books_categories.csv (647 rows)
+2026-12-05T10:53:48 UTC | INFO | pipeline |   | INFO:publish_final:wrote data/final/course_book_links.csv (72 rows)
+2026-12-05T10:53:48 UTC | INFO | pipeline |   | INFO:publish_final:wrote data/final/reading_book_links.csv (72 rows)
+2026-12-05T10:53:48 UTC | INFO | pipeline |   | INFO:publish_final:wrote reports/unresolved_titles.csv (43 rows)
+2026-12-05T10:53:48 UTC | INFO | pipeline | DONE  Final tables (0.6s)
+2026-12-05T10:53:48 UTC | INFO | pipeline | START Data dictionary: -m src.data_dictionary
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | INFO:data_dictionary:wrote data/final/data_dictionary.csv (61 columns documented)
+2026-12-05T10:53:49 UTC | INFO | pipeline | DONE  Data dictionary (0.6s)
+2026-12-05T10:53:49 UTC | INFO | pipeline | START Validation: -m src.validate
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | isbn13_check_digit_valid: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | missing_isbn_only_where_expected: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | publication_year_not_in_future: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | date_precision_valid: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | book_key_unique: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | title_not_empty: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | authors_reference_existing_books: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | categories_reference_existing_books: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | course_links_reference_existing_books: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | every_reading_item_resolved_or_flagged: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | reading_book_links_unique: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | merge_row_counts_reconcile: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | raw_equals_clean_plus_rejected: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline |   | raw_files_match_manifest_sha256: PASS (failing_rows=0)
+2026-12-05T10:53:49 UTC | INFO | pipeline | DONE  Validation (0.6s)
+2026-12-05T10:53:49 UTC | INFO | pipeline | START Figure: publication year (final books): -m src.transformation.figures --books data/final/books.csv
+2026-12-05T10:53:50 UTC | INFO | pipeline |   | Saved final publication-year histogram, counts and notes.
+2026-12-05T10:53:50 UTC | INFO | pipeline | DONE  Figure: publication year (final books) (1.0s)
+2026-12-05T10:53:50 UTC | INFO | pipeline | START Figure: books by language: -m src.api_collection.language_chart
+2026-12-05T10:53:51 UTC | INFO | pipeline |   |          Open Library  Google Books
+2026-12-05T10:53:51 UTC | INFO | pipeline |   | English            54           132
+2026-12-05T10:53:51 UTC | INFO | pipeline |   | Unknown             4             0
+2026-12-05T10:53:51 UTC | INFO | pipeline |   | German              0             1
+2026-12-05T10:53:51 UTC | INFO | pipeline |   | Spanish             0             1
+2026-12-05T10:53:51 UTC | INFO | pipeline |   | Italian             0             1
+2026-12-05T10:53:51 UTC | INFO | pipeline |   | Saved: reports\figures\books_by_language_api_candidates.png
+2026-12-05T10:53:51 UTC | INFO | pipeline | DONE  Figure: books by language (0.9s)
+2026-12-05T10:53:51 UTC | INFO | pipeline | START Figure: top subjects: -m src.subjects_figure
+2026-12-05T10:53:52 UTC | INFO | pipeline |   |      books                             subject
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 66      37                           Computers
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 23      26                          Algorithms
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 56      20                 Computer algorithms
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 146     19                         Mathematics
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 60      14                Computer programming
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 21      13                         Algorithmes
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 186     11                         Programming
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 180     10        Programmation (Informatique)
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 27       9                          Algoritmen
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 54       8            Computational complexity
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 80       8  Data structures (Computer science)
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 94       8        Electronic digital computers
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 143      8           Mathematical optimization
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 164      8                         Ordinateurs
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | 179      8                       Programmation
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | INFO:subjects_figure:wrote reports/figures/top15_subjects.png
+2026-12-05T10:53:52 UTC | INFO | pipeline | DONE  Figure: top subjects (1.0s)
+2026-12-05T10:53:52 UTC | INFO | pipeline | START Source evaluation report: -m src.api_collection.source_evaluation
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | Saved: reports\source_evaluation.md
+2026-12-05T10:53:52 UTC | INFO | pipeline | DONE  Source evaluation report (0.1s)
+2026-12-05T10:53:52 UTC | INFO | pipeline | START API issues report: -m src.api_collection.api_issues
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | api_response_issue: 2
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | no_candidates: 3
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | returned_isbn_differs: 2
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | returned_isbn_missing: 36
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | title_review: 20
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | Total issues: 63
+2026-12-05T10:53:52 UTC | INFO | pipeline |   | Saved: reports\api_collection_issues.csv
+2026-12-05T10:53:52 UTC | INFO | pipeline | DONE  API issues report (0.2s)
+2026-12-05T10:53:52 UTC | INFO | pipeline | pipeline finished OK

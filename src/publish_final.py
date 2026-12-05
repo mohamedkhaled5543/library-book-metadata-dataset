@@ -1,5 +1,6 @@
 
 """Build the published tables in data/final/ from integration and transformation outputs."""
+
 import logging
 import pandas as pd
 
@@ -19,7 +20,13 @@ def _read(path):
 def _write(df, path):
     out = ROOT / path
     out.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(out, index=False, encoding="utf-8-sig")
+
+    df.to_csv(
+        out,
+        index=False,
+        encoding="utf-8-sig"
+    )
+
     log.info("wrote %s (%d rows)", path, len(df))
 
 
@@ -30,16 +37,22 @@ def build_final(cfg=None):
     final = cfg["paths"]["final"]
     reports = cfg["paths"]["reports"]
 
-    books = _read(f"{interim}/integration/books_integrated.csv")
+    # Read integrated books and merge log
+    books = _read(
+        f"{interim}/integration/books_integrated.csv"
+    )
+
     merge_log = _read(
         f"{interim}/integration/book_record_merge_log.csv"
     )
 
+    # Keep only representative records
     rep = merge_log.loc[
         merge_log["role"] == "representative",
         ["book_id", "book_key"]
     ]
 
+    # Build final authors table
     authors = _read(
         f"{interim}/transformation/books_authors.csv"
     ).merge(rep, on="book_id", how="inner")
@@ -52,7 +65,9 @@ def build_final(cfg=None):
         authors.sort_values(
             ["book_key", "source", "author_position"]
         )
-        .drop_duplicates(["book_key", "author_name_key"])
+        .drop_duplicates(
+            ["book_key", "author_name_key"]
+        )
     )
 
     authors["author_position"] = (
@@ -69,6 +84,7 @@ def build_final(cfg=None):
         ]
     ]
 
+    # Build final categories table
     cats = _read(
         f"{interim}/transformation/books_categories.csv"
     ).merge(rep, on="book_id", how="inner")
@@ -87,9 +103,20 @@ def build_final(cfg=None):
     )
 
     cats = cats[
-        ["book_key", "category_type", "category", "source"]
+        [
+            "book_key",
+            "category_type",
+            "category",
+            "source"
+        ]
     ]
 
+    # Add book_id to the published books table
+    books.insert(0, "book_id", books["book_key"])
+
+ 
+
+    # Write final tables
     _write(books, f"{final}/books.csv")
     _write(authors, f"{final}/books_authors.csv")
     _write(cats, f"{final}/books_categories.csv")
