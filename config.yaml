@@ -1,0 +1,31 @@
+﻿project:
+  name: library_book_metadata
+  twist: "TODO: put the parameter the instructor gave the team"
+
+as_of_utc_date: "2026-12-01"
+
+paths:
+  raw_manifest: data/raw/MANIFEST.csv
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+  figures: reports/figures
+  log_file: logs/pipeline.log
+
+api:
+  timeout_seconds: 30
+  max_retries: 3
+  backoff_seconds: 2
+
+scraper:
+  delay_seconds: 1
+  user_agent: "TODO descriptive-agent (contact: your-email@example.com)"
+
+cleaning:
+  fuzzy_title_threshold: 0.9
+
+validation:
+  isbn13_length: 13
+  allowed_date_precisions: [year, month, day]
+  top_n_subjects: 15
