@@ -1,0 +1,44 @@
+﻿reading_id,course_id,reading_title,side,reason,detail,best_book_key,similarity,reading_status,book_title,source_status
+6.006-spring-2008:3,6.006-spring-2008,Speed-Up Techniques for Shortest-Path Computations,mit,host_isbn_not_the_item,article carries the ISBN of the book that contains it; equivalence is not assumed,ISBN:9783540709176,,host_isbn_review,,
+6.006-spring-2008:5,6.006-spring-2008,An Ergonomic Model of Keyboard Fingering for Melodic Fragments,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.006-spring-2008:6,6.006-spring-2008,A Simple Algorithm for Automatic Generation of Polyphonic Piano Fingerings,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.046j-fall-2005:36,6.046j-fall-2005,Amortized efficiency of list update and paging rules,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.046j-fall-2005:37,6.046j-fall-2005,Cache-Oblivious Algorithms and Data Structures,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.854j-fall-2008:3,6.854j-fall-2008,Self-adjusting Binary Search Trees,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.854j-fall-2008:16,6.854j-fall-2008,Polynomial Time Approximation Schemes for Euclidean Traveling Salesman and Other Geometric Problems,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.854j-fall-2008:19,6.854j-fall-2008,Data streams: Algorithms and applications,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.854j-fall-2008:20,6.854j-fall-2008,"An Algorithmic Theory of Numbers, Graphs, and Convexity",mit,host_isbn_not_the_item,article carries the ISBN of the book that contains it; equivalence is not assumed,ISBN:9780898712032,,host_isbn_review,,
+6.046j-spring-2012:17,6.046j-spring-2012,Elementary Probability Theory with Stochastic Processes,mit,title_only_needs_review,best title match ISBN:9780387900964 sim=1.0 author_overlap=True year_match=True tied_with=2,ISBN:9780387900964,1.0,book_title_author,,
+6.441-spring-2010:4,6.441-spring-2010,Predictive Coding: Part I,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:5,6.441-spring-2010,A Method for the Construction of Minimum-Redundancy Codes,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:6,6.441-spring-2010,Noiseless Coding of Correlated Information Sources,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:7,6.441-spring-2010,Predictive Coding: Part II,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:8,6.441-spring-2010,Variations on a Theme by Huffman,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:9,6.441-spring-2010,A Simple Derivation of the Coding Theorem and Some Applications,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:10,6.441-spring-2010,The Role of Feedback in Communication,mit,host_isbn_not_the_item,article carries the ISBN of the book that contains it; equivalence is not assumed,ISBN:9789024736959,,host_isbn_review,,
+6.441-spring-2010:11,6.441-spring-2010,Multiple User Information Theory,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:12,6.441-spring-2010,Multiple Access Channels with Arbitrarily Correlated Sources,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:13,6.441-spring-2010,A Perspective on Multiaccess Channels,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:14,6.441-spring-2010,Comments on Broadcast Channels,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:15,6.441-spring-2010,Cooperative Broadcasting,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:16,6.441-spring-2010,The Capacity Region of the Gaussian Multiple-Input Multiple-Output Broadcast Channel,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:17,6.441-spring-2010,On the Duality of Gaussian Multiple-Access and Broadcast Channels,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:18,6.441-spring-2010,"Capacity, Mutual Information, and Coding for Finite-State Markov Channels",mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+6.441-spring-2010:19,6.441-spring-2010,Bandwidth Scaling for Fading Multipath Channels,mit,non_book_no_isbn,article/non-book without ISBN; not matched on purpose,,,non_book_without_isbn,,
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:15,ISBN:9780357670583,,,Introduction to the theory of computation,open_library_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:17,ISBN:9780387901596,,,Elementary probability theory with stochastic processes,open_library_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:13,ISBN:9780486143668,,,Combinatorial Optimization,google_books_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:15,ISBN:9780534950972,,,Introduction to the Theory of Computation,open_library_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:15,ISBN:9780619217648,,,Introduction to the Theory of Computation (Ise),both
+,,,books,host_book_of_article_item,book that contains an article reading item; not linked on purpose,ISBN:9780898712032,,,"An algorithmic theory of numbers, graphs, and convexity",both
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:15,ISBN:9781133187813,,,Introduction to the Theory of Computation. Michael Sipser,open_library_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:17,ISBN:9781468495140,,,Elementary Probability Theory,google_books_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:17,ISBN:9781475739732,,,Elementary Probability Theory with Stochastic Processes,google_books_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-fall-2005:28,ISBN:9783540133025,,,Data Structures and Algorithms 1,google_books_only
+,,,books,host_book_of_article_item,book that contains an article reading item; not linked on purpose,ISBN:9783540709176,,,STACS 2007,both
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:15,ISBN:9787111602057,,,Introduction to the Theory of Computation (third Edition),google_books_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:17,ISBN:9787510004629,,,Elementary Probability Theory,google_books_only
+,,,books,host_book_of_article_item,book that contains an article reading item; not linked on purpose,ISBN:9789024736959,,,Performance limits in communication theory and practice,both
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.003-fall-2011:2,ISBN:9789701701164,,,Señales y sistemas,google_books_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:17,NOISBN:GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:LBK2uQEACAAJ,,,Elementary Probabilitity Theory with Stochastic Processes,google_books_only
+,,,books,alternate_edition_or_candidate,returned by the API search for reading item(s): 6.046j-spring-2012:17,NOISBN:GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:vgqp0QEACAAJ,,,Elementary Probability Theory with Stochastic Processes,google_books_only
