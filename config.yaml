@@ -20,7 +20,7 @@ api:
 
 scraper:
   delay_seconds: 1
-  user_agent: "TODO descriptive-agent (contact: your-email@example.com)"
+  user_agent: "LibraryBookMetadataProject/1.0 (Educational research; contact: mohamedeissa651@gmail.com)"
 
 cleaning:
   fuzzy_title_threshold: 0.9
