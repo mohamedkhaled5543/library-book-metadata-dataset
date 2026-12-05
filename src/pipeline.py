@@ -76,7 +76,7 @@ def main():
     run_module("Source evaluation report", "src.api_collection.source_evaluation")
     run_module("API issues report", "src.api_collection.api_issues")
     run_module("Visualization notes", "src.visualization_notes")
-
+    run_module("README", "src.generate_report")
     log.info("pipeline finished OK")
 
 if __name__ == "__main__":

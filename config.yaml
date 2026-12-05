@@ -1,6 +1,31 @@
-﻿project:
+﻿
+project:
   name: library_book_metadata
-  twist: "TODO: put the parameter the instructor gave the team"
+
+team:
+  - person: 1
+    name: Mohamed Khaled
+    responsibility: MIT Collection
+
+  - person: 2
+    name: Yara Anwar
+    responsibility: API Collection
+
+  - person: 3
+    name: Sarah Sayed
+    responsibility: Profiling & Cleaning
+
+  - person: 4
+    name: Abdelrahman Wael
+    responsibility: Dates, Text & Transformation
+
+  - person: 5
+    name: Doha Mostafaa
+    responsibility: Integration
+
+  - person: 6
+    name: Hager Hasanin Mohamed Abdelgawad
+    responsibility: Validation & Publishing
 
 as_of_utc_date: "2026-12-01"
 
