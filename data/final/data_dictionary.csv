@@ -60,3 +60,19 @@ reading_book_links,year_agrees,text,Whether reading-list year equals book year (
 reading_book_links,in_api_query_results,text,True when the book was also returned by the API search for that reading item (independent cross-check).,True,0.0
 reading_book_links,reading_year,number,Year written in the reading list (blank when missing).,2009,0.028
 reading_book_links,book_year,number,Publication year of the matched book.,2009,0.0
+mit_reading_items,course_id,text,MIT OpenCourseWare course id and term (foreign key to course_book_links.course_id).,6.006-fall-2011,0.0
+mit_reading_items,course_title,text,Course title.,Introduction to Algorithms,0.0
+mit_reading_items,source_url,text,URL of the OCW readings page the item was scraped from.,https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/readings/,0.0
+mit_reading_items,source_html,text,Path of the saved raw HTML snapshot in data/raw/mit_pages/ (provenance).,data/raw/mit_pages/6.006-fall-2011.html,0.0
+mit_reading_items,element_index,number,Position of the item on the readings page; reading_id = <course_id>:<element_index>.,2,0.0
+mit_reading_items,author,text,Authors as written in the citation (name order not normalized).,"Cormen, Thomas, Charles Leiserson, Ronald Rivest, and Clifford Stein",0.0
+mit_reading_items,title,text,Title parsed from the citation.,Introduction to Algorithms,0.0
+mit_reading_items,edition_text,text,Edition text found in the citation (for example '3rd ed'); blank when not stated.,3rd ed,0.849
+mit_reading_items,year,number,Publication year written in the citation; blank when missing.,2009,0.032
+mit_reading_items,isbn_raw,text,ISBN exactly as written in the citation (hyphens and ISBN-10 kept).,9780262033848,0.29
+mit_reading_items,isbn13,text,Verified ISBN-13 (ISBN-10 converted; several ISBNs are ';'-separated); blank when none.,9780262033848,0.29
+mit_reading_items,item_type,text,book or article.,book,0.0
+mit_reading_items,original_citation,text,"Full citation text as scraped, kept for traceability.","Buy at MIT Press Cormen, Thomas, Charles Leiserson, Ronald Rivest, and Clifford Stein. Introduction to Algorithms . 3rd ed. MIT Press, 2009. ISBN: 9780262033848.",0.0
+mit_reading_items,citation_text,text,Citation text after removing page chrome such as 'Buy at MIT Press'.,"Cormen, Thomas, Charles Leiserson, Ronald Rivest, and Clifford Stein. Introduction to Algorithms . 3rd ed. MIT Press, 2009. ISBN: 9780262033848.",0.0
+mit_reading_items,review_status,text,auto_parsed or manually reviewed (see reports/mit_manual_review.csv).,auto_parsed,0.0
+mit_reading_items,review_notes,text,Reviewer note for manually checked items; blank otherwise.,missing_year,0.925

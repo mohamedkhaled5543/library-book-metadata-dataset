@@ -1,3 +1,4 @@
+
 """Build data/final/data_dictionary.csv from the real published tables.
 
 Descriptions are written here; type, example and missing share are computed from the data.
@@ -84,6 +85,24 @@ D = {
         "reading_year": "Year written in the reading list (blank when missing).",
         "book_year": "Publication year of the matched book.",
     },
+    "mit_reading_items": {
+        "course_id": "MIT OpenCourseWare course id and term (foreign key to course_book_links.course_id).",
+        "course_title": "Course title.",
+        "source_url": "URL of the OCW readings page the item was scraped from.",
+        "source_html": "Path of the saved raw HTML snapshot in data/raw/mit_pages/ (provenance).",
+        "element_index": "Position of the item on the readings page; reading_id = <course_id>:<element_index>.",
+        "author": "Authors as written in the citation (name order not normalized).",
+        "title": "Title parsed from the citation.",
+        "edition_text": "Edition text found in the citation (for example '3rd ed'); blank when not stated.",
+        "year": "Publication year written in the citation; blank when missing.",
+        "isbn_raw": "ISBN exactly as written in the citation (hyphens and ISBN-10 kept).",
+        "isbn13": "Verified ISBN-13 (ISBN-10 converted; several ISBNs are ';'-separated); blank when none.",
+        "item_type": "book or article.",
+        "original_citation": "Full citation text as scraped, kept for traceability.",
+        "citation_text": "Citation text after removing page chrome such as 'Buy at MIT Press'.",
+        "review_status": "auto_parsed or manually reviewed (see reports/mit_manual_review.csv).",
+        "review_notes": "Reviewer note for manually checked items; blank otherwise.",
+    },
 }
 
 
@@ -118,3 +137,4 @@ def build(cfg=None):
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO)
     build()
+    

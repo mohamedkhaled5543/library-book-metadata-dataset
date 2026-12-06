@@ -49,7 +49,7 @@ scraper:
 
 cleaning:
   fuzzy_title_threshold: 0.9
-
+  review_threshold: 0.6
 validation:
   isbn13_length: 13
   allowed_date_precisions: [year, month, day]
