@@ -268,7 +268,7 @@ def build(cfg=None):
         ),
         (
             "Books by Language",
-            "books_by_language_api_candidates.png"
+            "books_by_language.png"
         ),
         (
             "Top 15 Subjects",
@@ -440,10 +440,17 @@ project data.
 * Open Library subjects are multilingual and were not merged
   (for example *Algorithms* / *Algorithmes*); Google Books page
   count is missing for 44% of clean records.
-* The language figure counts source candidates before integration,
-  and almost all are English.
+* The language figure counts the final integrated books; almost all
+  are English, so language diversity is very limited.
 * Snapshots were taken in November 2026; live APIs and OCW pages
   may differ today.
+* The saved robots.txt copies in `data/raw/robots/` (with `ROBOTS_LOG.csv`)
+  are evidence of the scraper's ethics check; they are not part of the
+  hashed manifest.
+* 0 invalid dates were found in the data
+  (`reports/invalid_dates.csv` is header-only by design).
+* Open Library author cache saved 30 requests
+  (76 unique authors for 106 author references).
 
 ## 8. Team roles
 

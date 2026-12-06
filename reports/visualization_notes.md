@@ -8,9 +8,9 @@ File: `reports/figures/publication_year_histogram_final.png`
 74 of 75 books have a valid publication year, from 1968 to 2021. The busiest decade is 1980-1989 with 21 books; partial dates count only their observed year.
 
 ## Figure 2: Books by language
-File: `reports/figures/books_by_language_api_candidates.png`
+File: `reports/figures/books_by_language.png`
 
-Open Library: English is most common (54/58). Google Books: English is most common (132/135). This chart counts source candidates before integration, so its totals differ from the final 75 books.
+Final books: English is most common (73/75). This chart counts source candidates before integration, so its totals differ from the final 75 books.
 
 ## Figure 3: Top 15 subjects
 File: `reports/figures/top15_subjects.png`

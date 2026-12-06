@@ -20,7 +20,7 @@ Exit code 0 means every stage ran and the validation checks passed. The run writ
 
 ```
 schtasks /Create /TN "LibraryBookPipeline" /SC WEEKLY /D SUN /ST 05:00 ^
-  /TR "cmd /c cd /d C:\Users\DEL\Documents\library-book-metadata-dataset && .venv\Scripts\python.exe -m src.pipeline"
+   /TR "cmd /c cd /d C:\path\to\library-book-metadata-dataset && .venv\Scripts\python.exe -m src.pipeline"
 ```
 
 Task Scheduler uses the local time of the machine; 05:00 in Cairo (UTC+2) is 03:00 UTC.

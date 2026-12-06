@@ -69,8 +69,9 @@ STAGES = [
     ("fig_year", "Figure: publication year (final books)",
      "src.transformation.figures", ["--books", "{final}/books.csv"]),
 
-    ("fig_language", "Figure: books by language",
-     "src.api_collection.language_chart", []),
+    ("fig_language", "Figure: books by language (final books)",
+     "src.api_collection.language_chart",
+     ["--books", "{final}/books.csv", "--language-column", "language"]),
 
     ("fig_subjects", "Figure: top subjects",
      "src.subjects_figure", []),

@@ -9,6 +9,10 @@ from urllib.robotparser import RobotFileParser
 
 import requests
 
+from src.settings import load_config
+
+_CFG = load_config()
+
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -18,13 +22,10 @@ ROBOTS_DIR = PROJECT_ROOT / "data" / "raw" / "robots"
 ROBOTS_LOG_PATH = ROBOTS_DIR / "ROBOTS_LOG.csv"
 MANIFEST_PATH = PROJECT_ROOT / "data" / "MANIFEST.csv"
 
-USER_AGENT = (
-    "LibraryBookMetadataProject/1.0 "
-    "(Educational research; contact: mohamedeissa651@gmail.com)"
-)
+USER_AGENT = _CFG["scraper"]["user_agent"]
 
-REQUEST_DELAY_SECONDS = 1.0
-TIMEOUT_SECONDS = 30
+REQUEST_DELAY_SECONDS = float(_CFG["scraper"]["delay_seconds"])
+TIMEOUT_SECONDS = _CFG["api"]["timeout_seconds"]
 MAX_REDIRECTS = 10
 
 MANIFEST_FIELDS = [

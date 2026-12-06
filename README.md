@@ -91,9 +91,9 @@ project data.
 
 ### 6.2. Books by Language
 
-Open Library: English is most common (54/58). Google Books: English is most common (132/135). This chart counts source candidates before integration, so its totals differ from the final 75 books.
+Final books: English is most common (73/75). This chart counts source candidates before integration, so its totals differ from the final 75 books.
 
-![Books by Language](reports/figures/books_by_language_api_candidates.png)
+![Books by Language](reports/figures/books_by_language.png)
 
 ### 6.3. Top 15 Subjects
 
@@ -134,10 +134,17 @@ Of 64 Open Library books and 68 Google Books books, 57 are the same book in both
 * Open Library subjects are multilingual and were not merged
   (for example *Algorithms* / *Algorithmes*); Google Books page
   count is missing for 44% of clean records.
-* The language figure counts source candidates before integration,
-  and almost all are English.
+* The language figure counts the final integrated books; almost all
+  are English, so language diversity is very limited.
 * Snapshots were taken in November 2026; live APIs and OCW pages
   may differ today.
+* The saved robots.txt copies in `data/raw/robots/` (with `ROBOTS_LOG.csv`)
+  are evidence of the scraper's ethics check; they are not part of the
+  hashed manifest.
+* 0 invalid dates were found in the data
+  (`reports/invalid_dates.csv` is header-only by design).
+* Open Library author cache saved 30 requests
+  (76 unique authors for 106 author references).
 
 ## 8. Team roles
 

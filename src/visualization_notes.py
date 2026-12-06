@@ -30,7 +30,7 @@ def build(cfg=None):
               f"partial dates count only their observed year.")
 
     # 2. books by language (stage note, pre-integration candidates)
-    lang_file = ROOT / reports / "books_by_language_api_candidates_notes.md"
+    lang_file = ROOT / reports / "books_by_language_notes.md"
     lang_lines = []
     if lang_file.exists():
         lang_lines = [l[2:].strip() for l in lang_file.read_text(encoding="utf-8").splitlines() if l.startswith("- ")]
@@ -70,7 +70,7 @@ def build(cfg=None):
 
     parts = [
         ("Publication year of final books", f"{figs}/publication_year_histogram_final.png", s_year),
-        ("Books by language", f"{figs}/books_by_language_api_candidates.png", s_lang),
+        ("Books by language", f"{figs}/books_by_language.png", s_lang),
         (f"Top {cfg['validation']['top_n_subjects']} subjects", f"{figs}/top15_subjects.png", s_subj),
         ("Missing values before and after cleaning", f"{figs}/missing_values_before_after.png", s_missing),
         ("Page count before and after cleaning", f"{figs}/page_count_before_after.png", s_pages),
