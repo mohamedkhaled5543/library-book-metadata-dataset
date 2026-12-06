@@ -1,5 +1,6 @@
 """Paths and thresholds for Member 3 (profiling & cleaning). Edit values here only."""
 from pathlib import Path
+from src.settings import load_config
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -28,9 +29,11 @@ MISSING_POLICY = REPORTS / "missing_value_policy.md"
 CLEANING_SUMMARY = REPORTS / "cleaning_summary.json"
 VIZ_NOTES = REPORTS / "cleaning_visualization_notes.md"
 
-# ---- thresholds (documented in the README "key cleaning decisions") ----------------
-ACCEPT_THRESHOLD = 0.90   # title similarity >= this AND author overlap  -> auto accepted
-REVIEW_THRESHOLD = 0.60   # between REVIEW and ACCEPT (or no author overlap) -> human review
+# ---- thresholds loaded from config.yaml ---------------------------------------------
+_cfg = load_config()["cleaning"]
+
+ACCEPT_THRESHOLD = float(_cfg["fuzzy_title_threshold"])
+REVIEW_THRESHOLD = float(_cfg["review_threshold"])
                           # below REVIEW_THRESHOLD -> rejected (low_title_similarity)
 MIN_BOOK_YEAR = 1450      # Gutenberg; earlier years are impossible for a printed book
 MAX_PAGE_COUNT = 5000     # larger values are treated as implausible

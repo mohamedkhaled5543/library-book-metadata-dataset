@@ -1,0 +1,78 @@
+﻿table,column,type,description,example,missing_share
+books,book_id,text,Published book identifier (same value as book_key).,ISBN:9780030848667,0.0
+books,book_key,text,Book identity: 'ISBN:<anchor ISBN-13>' or an own key for books without ISBN. Unique; join key for child tables.,ISBN:9780030848667,0.0
+books,anchor_isbn13,text,The one ISBN-13 that identifies this book (blank only for books without any ISBN).,9780030848667,0.027
+books,anchor_rule,text,"Rule that chose the anchor ISBN (isbn13_primary, isbn13_query_in_record, isbn13_first_of_many, query_isbn_title_only, no_isbn_own_row).",isbn13_primary,0.0
+books,isbn13_all,text,"All verified ISBN-13 values of the book, ';'-separated (other editions/formats/volumes stay different books).",9780030848667,0.04
+books,title,text,Book title as published by the source.,Combinatorial optimization,0.0
+books,subtitle,text,Subtitle when the source gives one.,Networks and Matroids,0.707
+books,authors,text,"Author names as one string, ';'-separated, order normalized conservatively.",Eugene L. Lawler,0.0
+books,publisher,text,Publisher names as a JSON list (sources may give several spellings).,"[""Holt, Rinehart and Winston""]",0.067
+books,language,text,"ISO 639-1 language code (en, es, ...); blank when the source gives none.",en,0.013
+books,page_count,number,Number of pages (Google Books); blank when unknown.,396.0,0.2
+books,publication_year,number,"Publication year taken from Open Library first, then Google Books.",1976,0.013
+books,publication_date_utc,text,"Publication date as ISO-8601 UTC. For year/month precision the date is a storage anchor (first day), not a claim about the day.",1976-01-01T00:00:00Z,0.013
+books,date_precision,text,"Precision of the original date: year, month or day (blank when the date is missing).",year,0.013
+books,date_status,text,valid or missing (invalid dates are logged in reports/invalid_dates.csv).,valid,0.0
+books,edition_number,number,Edition number extracted from the title text (blank when not stated or ambiguous).,3,0.947
+books,in_open_library,text,True when an Open Library record backs this book.,True,0.0
+books,in_google_books,text,True when a Google Books record backs this book.,True,0.0
+books,ol_book_id,text,Source-scoped id of the Open Library record (provenance).,OL:isbn13:9780030848667:1,0.147
+books,gb_book_id,text,Source-scoped id of the Google Books record (provenance).,GB:isbn13:9780030848667:w_lQAAAAMAAJ,0.093
+books,n_ol_records,number,Number of Open Library candidate records merged into this book.,1,0.0
+books,n_gb_records,number,Number of Google Books candidate records merged into this book (duplicate listings are logged in the merge log).,1,0.0
+books,cross_source_basis,text,How the two sources were joined: isbn13_verified or title_only_via_query (medium confidence); blank for one-source books.,title_only_via_query,0.24
+books,cross_source_title_similarity,number,Normalized title similarity between the two source records (0-1).,1.0,0.24
+books,year_conflict,text,True when Open Library and Google Books give different publication years (edition vs first publication).,False,0.0
+books,source_status,text,"both, open_library_only or google_books_only.",both,0.0
+books_authors,book_key,text,Foreign key to books.book_key.,ISBN:9780030848667,0.0
+books_authors,author_position,number,Order of the author within the book (1 = first).,1,0.0
+books_authors,author_name,text,Author name (family-name order normalized when unambiguous).,Eugene L. Lawler,0.0
+books_authors,name_status,text,"as_given or ambiguous_name_order (kept for review, never guessed).",as_given,0.0
+books_authors,source,text,Source that supplied the name: Open Library or Google Books.,Google Books,0.0
+books_categories,book_key,text,Foreign key to books.book_key.,ISBN:9780030848667,0.0
+books_categories,category_type,text,subject (Open Library subjects) or category (Google Books categories).,category,0.0
+books_categories,category,text,Subject or category label as published (labels can be in other languages).,Computers,0.0
+books_categories,source,text,Source that supplied the label.,Google Books,0.0
+course_book_links,course_id,text,MIT OpenCourseWare course id and term.,18.100a-fall-2012,0.0
+course_book_links,book_key,text,Foreign key to books.book_key.,ISBN:9780130811325,0.0
+course_book_links,course_title,text,Course title.,Introduction to Analysis,0.0
+course_book_links,n_reading_items,number,Number of reading-list items of the course that point to the book.,1,0.0
+course_book_links,reading_ids,text,"Reading item ids behind the link, ';'-separated.",18.100a-fall-2012:2,0.0
+course_book_links,match_methods,text,Methods used for those items (isbn13_anchor or title_author_auto).,isbn13_anchor,0.0
+course_book_links,weakest_confidence,text,Lowest confidence among the items: high (ISBN) or medium (title and author).,high,0.0
+course_book_links,title,text,Book title (copied from books for readability).,Introduction to analysis,0.0
+course_book_links,authors,text,Book authors (copied from books).,Arthur Mattuck,0.0
+course_book_links,publication_year,number,Book publication year (copied from books).,1999,0.0
+course_book_links,date_precision,text,Date precision of the book (copied from books).,year,0.0
+course_book_links,date_status,text,Date status of the book (copied from books).,valid,0.0
+course_book_links,source_status,text,Source coverage of the book (copied from books).,both,0.0
+reading_book_links,reading_id,text,Reading item id: <course_id>:<element index>.,6.006-fall-2011:2,0.0
+reading_book_links,course_id,text,Course the item belongs to.,6.006-fall-2011,0.0
+reading_book_links,reading_title,text,Title parsed from the reading list.,Introduction to Algorithms,0.0
+reading_book_links,book_key,text,Foreign key to books.book_key.,ISBN:9780262033848,0.0
+reading_book_links,match_method,text,isbn13_anchor (verified ISBN-13 equals the anchor) or title_author_auto (no usable ISBN).,isbn13_anchor,0.0
+reading_book_links,matched_isbn13,text,The ISBN-13 that produced the match (blank for title matches).,9780262033848,0.056
+reading_book_links,confidence,text,"high for ISBN matches, medium for title-only matches.",high,0.0
+reading_book_links,title_similarity,number,Similarity between the reading title and the book title (0-1).,1.0,0.0
+reading_book_links,title_check,text,ok when the title check passed.,ok,0.0
+reading_book_links,year_agrees,text,Whether reading-list year equals book year (only evaluated for title matches).,False,0.944
+reading_book_links,in_api_query_results,text,True when the book was also returned by the API search for that reading item (independent cross-check).,True,0.0
+reading_book_links,reading_year,number,Year written in the reading list (blank when missing).,2009,0.028
+reading_book_links,book_year,number,Publication year of the matched book.,2009,0.0
+mit_reading_items,course_id,text,MIT OpenCourseWare course id and term (foreign key to course_book_links.course_id).,6.006-fall-2011,0.0
+mit_reading_items,course_title,text,Course title.,Introduction to Algorithms,0.0
+mit_reading_items,source_url,text,URL of the OCW readings page the item was scraped from.,https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/readings/,0.0
+mit_reading_items,source_html,text,Path of the saved raw HTML snapshot in data/raw/mit_pages/ (provenance).,data/raw/mit_pages/6.006-fall-2011.html,0.0
+mit_reading_items,element_index,number,Position of the item on the readings page; reading_id = <course_id>:<element_index>.,2,0.0
+mit_reading_items,author,text,Authors as written in the citation (name order not normalized).,"Cormen, Thomas, Charles Leiserson, Ronald Rivest, and Clifford Stein",0.0
+mit_reading_items,title,text,Title parsed from the citation.,Introduction to Algorithms,0.0
+mit_reading_items,edition_text,text,Edition text found in the citation (for example '3rd ed'); blank when not stated.,3rd ed,0.849
+mit_reading_items,year,number,Publication year written in the citation; blank when missing.,2009,0.032
+mit_reading_items,isbn_raw,text,ISBN exactly as written in the citation (hyphens and ISBN-10 kept).,9780262033848,0.29
+mit_reading_items,isbn13,text,Verified ISBN-13 (ISBN-10 converted; several ISBNs are ';'-separated); blank when none.,9780262033848,0.29
+mit_reading_items,item_type,text,book or article.,book,0.0
+mit_reading_items,original_citation,text,"Full citation text as scraped, kept for traceability.","Buy at MIT Press Cormen, Thomas, Charles Leiserson, Ronald Rivest, and Clifford Stein. Introduction to Algorithms . 3rd ed. MIT Press, 2009. ISBN: 9780262033848.",0.0
+mit_reading_items,citation_text,text,Citation text after removing page chrome such as 'Buy at MIT Press'.,"Cormen, Thomas, Charles Leiserson, Ronald Rivest, and Clifford Stein. Introduction to Algorithms . 3rd ed. MIT Press, 2009. ISBN: 9780262033848.",0.0
+mit_reading_items,review_status,text,auto_parsed or manually reviewed (see reports/mit_manual_review.csv).,auto_parsed,0.0
+mit_reading_items,review_notes,text,Reviewer note for manually checked items; blank otherwise.,missing_year,0.925

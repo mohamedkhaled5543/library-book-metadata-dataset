@@ -14,7 +14,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 COURSE_REGISTRY = PROJECT_ROOT / "data" / "course_sources.csv"
 RAW_PAGES_DIR = PROJECT_ROOT / "data" / "raw" / "mit_pages"
 
-OUTPUT_DIR = PROJECT_ROOT / "data" / "raw" / "reading_items"
+OUTPUT_DIR = PROJECT_ROOT / "data" / "interim" / "mit_collection"
 OUTPUT_FILE = OUTPUT_DIR / "mit_reading_items_parsed.csv"
 FINAL_PATH = PROJECT_ROOT / "data" / "final" / "mit_reading_items.csv"
 

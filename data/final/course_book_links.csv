@@ -1,0 +1,73 @@
+﻿course_id,book_key,course_title,n_reading_items,reading_ids,match_methods,weakest_confidence,title,authors,publication_year,date_precision,date_status,source_status
+18.100a-fall-2012,ISBN:9780130811325,Introduction to Analysis,1,18.100a-fall-2012:2,isbn13_anchor,high,Introduction to analysis,Arthur Mattuck,1999,year,valid,both
+6.0001-fall-2016,ISBN:9780262529624,Introduction to Computer Science and Programming in Python,1,6.0001-fall-2016:1,isbn13_anchor,high,"Introduction to Computation and Programming Using Python, second edition",John V. Guttag,2016,day,valid,google_books_only
+6.003-fall-2011,ISBN:9780138147570,Signals and Systems,1,6.003-fall-2011:2,isbn13_anchor,high,Signals & systems,Alan V. Oppenheim; Alan S. Willsky,1997,year,valid,open_library_only
+6.006-fall-2011,ISBN:9780262033848,Introduction to Algorithms,1,6.006-fall-2011:2,isbn13_anchor,high,Introduction to Algorithms,Thomas H. Cormen; Charles E. Leiserson; Ronald L. Rivest; Clifford Stein,2009,year,valid,both
+6.006-spring-2008,ISBN:9780262032933,Introduction to Algorithms,1,6.006-spring-2008:2,isbn13_anchor,high,Introduction to algorithms,Thomas H. Cormen; Charles E. Leiserson; Ronald L. Rivest; Clifford Stein,2001,year,valid,both
+6.046j-fall-2005,ISBN:9780030848667,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:25,isbn13_anchor,high,Combinatorial optimization,Eugene L. Lawler,1976,year,valid,both
+6.046j-fall-2005,ISBN:9780070381247,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:26,isbn13_anchor,high,Introduction to Combinatorial Mathematics,Chung L. Liu,1968,day,valid,both
+6.046j-fall-2005,ISBN:9780130232434,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:15,isbn13_anchor,high,Algorithmics,Gilles Brassard,1988,year,valid,both
+6.046j-fall-2005,ISBN:9780131524477,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:32,isbn13_anchor,high,Combinatorial algorithms,Edward M. Reingold,1977,year,valid,both
+6.046j-fall-2005,ISBN:9780131524620,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:30,isbn13_anchor,high,Combinatorial Optimization,Christos H. Papadimitriou,1981,month,valid,both
+6.046j-fall-2005,ISBN:9780139702518,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:14,isbn13_anchor,high,Writing efficient programs,Jon Louis Bentley,1982,year,valid,both
+6.046j-fall-2005,ISBN:9780201000238,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:10,isbn13_anchor,high,Data structures and algorithms,Alfred V. Aho; John E. Hopcroft; Jeffrey D. Ullman,1983,year,valid,both
+6.046j-fall-2005,ISBN:9780201000290,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:9,isbn13_anchor,high,The design and analysis of computer algorithms,Alfred V. Aho; John E. Hopcroft; Jeffrey D. Ullman,1974,year,valid,both
+6.046j-fall-2005,ISBN:9780201060355,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:11,isbn13_anchor,high,Computer algorithms,Sara Baase,1988,year,valid,both
+6.046j-fall-2005,ISBN:9780201066739,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:33,isbn13_anchor,high,Algorithms,Robert Sedgewick,1988,year,valid,both
+6.046j-fall-2005,ISBN:9780201103311,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:12,isbn13_anchor,high,Programming pearls,Jon Louis Bentley,1989,year,valid,both
+6.046j-fall-2005,ISBN:9780201118896,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:13,isbn13_anchor,high,More programming pearls,Jon Louis Bentley,1988,year,valid,both
+6.046j-fall-2005,ISBN:9780201120370,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:27,isbn13_anchor,high,Introduction to algorithms,Udi Manber,1989,year,valid,both
+6.046j-fall-2005,ISBN:9780201142181,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:20,isbn13_anchor,high,Handbook of algorithms and data structures,G. H. Gonnet,1984,year,valid,both
+6.046j-fall-2005,ISBN:9780201417050,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:23,isbn13_anchor,high,Algorithms and Data Structures,Jeffrey H. Kingston; Jeffrey Kingston; Brian Cole,1991,month,valid,both
+6.046j-fall-2005,ISBN:9780201896831,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:24,isbn13_anchor,high,The Art of Computer Programming,Donald Knuth,1997,year,valid,both
+6.046j-fall-2005,ISBN:9780201896848,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:24,isbn13_anchor,high,The art of computer programming,Donald Knuth,1997,year,valid,both
+6.046j-fall-2005,ISBN:9780201896855,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:24,isbn13_anchor,high,The Art of Computer Programming: Volume 3,Donald Knuth,1968,year,valid,both
+6.046j-fall-2005,ISBN:9780262033848,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:2,isbn13_anchor,high,Introduction to Algorithms,Thomas H. Cormen; Charles E. Leiserson; Ronald L. Rivest; Clifford Stein,2009,year,valid,both
+6.046j-fall-2005,ISBN:9780387133027,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:28,isbn13_anchor,high,Data structures and algorithms,Kurt Mehlhorn,1984,year,valid,both
+6.046j-fall-2005,ISBN:9780387136424,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:28,isbn13_anchor,high,Data Structures and Algorithms,Kurt Mehlhorn,1984,month,valid,both
+6.046j-fall-2005,ISBN:9780387900964,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:16,isbn13_anchor,high,Elementary probability theory with stochastic processes.,Kai Lai Chung,1974,year,valid,both
+6.046j-fall-2005,ISBN:9780471028512,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:29,isbn13_anchor,high,An introduction to the theory of numbers,Ivan Morton Niven; H. S. Zuckerman; Hugh L. Montgomery,1980,year,valid,both
+6.046j-fall-2005,ISBN:9780471257080,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:18,isbn13_anchor,high,"An Introduction to Probability Theory and Its Applications, Volume 1",William Feller; William Feller,1968,year,valid,both
+6.046j-fall-2005,ISBN:9780471257097,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:18,isbn13_anchor,high,An Introduction to Probability Theory and Its Applications,William Feller,1971,year,valid,both
+6.046j-fall-2005,ISBN:9780521354653,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:31,isbn13_anchor,high,NUMERICAL RECIPES IN C.,William H. Press; Brian P. Flannery; Saul A. Teukolsky; William T. Vetterling,1988,year,valid,both
+6.046j-fall-2005,ISBN:9780521585194,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:21,isbn13_anchor,high,"Algorithms on strings, trees, and sequences",Dan Gusfield,1997,year,valid,both
+6.046j-fall-2005,ISBN:9780534947286,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:34,isbn13_anchor,high,Introduction to the theory of computation,Michael Sipser,1997,year,valid,both
+6.046j-fall-2005,ISBN:9780716710448,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:19,isbn13_anchor,high,Computers and Intractability,Michael R. Garey; David S. Johnson,1979,year,valid,google_books_only
+6.046j-fall-2005,ISBN:9780898711875,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:35,isbn13_anchor,high,Data structures and network algorithms,Robert E. Tarjan,1983,year,valid,both
+6.046j-fall-2005,ISBN:9780914894216,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:17,isbn13_anchor,high,Graph algorithms,Shimon Even,1979,year,valid,both
+6.046j-fall-2005,ISBN:9780914894223,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:22,isbn13_anchor,high,Fundamentals of computer algorithms,Ellis Horowitz,1978,year,valid,both
+6.046j-fall-2005,ISBN:9783540136415,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:28,isbn13_anchor,high,Data Structures and Algorithms II,K. Mehlhorn,1987,day,valid,both
+6.046j-spring-2012,ISBN:9780030848667,Design and Analysis of Algorithms,1,6.046j-spring-2012:13,title_author_auto,medium,Combinatorial optimization,Eugene L. Lawler,1976,year,valid,both
+6.046j-spring-2012,ISBN:9780070381247,Design and Analysis of Algorithms,1,6.046j-spring-2012:19,isbn13_anchor,high,Introduction to Combinatorial Mathematics,Chung L. Liu,1968,day,valid,both
+6.046j-spring-2012,ISBN:9780073523408,Design and Analysis of Algorithms,1,6.046j-spring-2012:3,isbn13_anchor,high,Algorithms,Sanjoy Dasgupta; Christos H. Papadimitriou; Umesh Vazirani,2006,day,valid,both
+6.046j-spring-2012,ISBN:9780131524620,Design and Analysis of Algorithms,1,6.046j-spring-2012:14,isbn13_anchor,high,Combinatorial Optimization,Christos H. Papadimitriou,1981,month,valid,both
+6.046j-spring-2012,ISBN:9780139702518,Design and Analysis of Algorithms,1,6.046j-spring-2012:7,isbn13_anchor,high,Writing efficient programs,Jon Louis Bentley,1982,year,valid,both
+6.046j-spring-2012,ISBN:9780201103311,Design and Analysis of Algorithms,1,6.046j-spring-2012:5,isbn13_anchor,high,Programming pearls,Jon Louis Bentley,1989,year,valid,both
+6.046j-spring-2012,ISBN:9780201118896,Design and Analysis of Algorithms,1,6.046j-spring-2012:6,isbn13_anchor,high,More programming pearls,Jon Louis Bentley,1988,year,valid,both
+6.046j-spring-2012,ISBN:9780201142181,Design and Analysis of Algorithms,1,6.046j-spring-2012:9,isbn13_anchor,high,Handbook of algorithms and data structures,G. H. Gonnet,1984,year,valid,both
+6.046j-spring-2012,ISBN:9780321295354,Design and Analysis of Algorithms,1,6.046j-spring-2012:4,isbn13_anchor,high,Algorithm Design,Jon Kleinberg; Éva Tardos,2005,day,valid,both
+6.046j-spring-2012,ISBN:9780387948607,Design and Analysis of Algorithms,1,6.046j-spring-2012:8,isbn13_anchor,high,The algorithm design manual,Steven S. Skiena,1998,year,valid,both
+6.046j-spring-2012,ISBN:9780471257080,Design and Analysis of Algorithms,1,6.046j-spring-2012:18,isbn13_anchor,high,"An Introduction to Probability Theory and Its Applications, Volume 1",William Feller; William Feller,1968,year,valid,both
+6.046j-spring-2012,ISBN:9780521585194,Design and Analysis of Algorithms,1,6.046j-spring-2012:12,isbn13_anchor,high,"Algorithms on strings, trees, and sequences",Dan Gusfield,1997,year,valid,both
+6.046j-spring-2012,ISBN:9780534947286,Design and Analysis of Algorithms,1,6.046j-spring-2012:15,title_author_auto,medium,Introduction to the theory of computation,Michael Sipser,1997,year,valid,both
+6.046j-spring-2012,ISBN:9780716710455,Design and Analysis of Algorithms,1,6.046j-spring-2012:11,isbn13_anchor,high,Computers and intractability,Michael R. Garey; David S. Johnson,1979,year,valid,open_library_only
+6.046j-spring-2012,ISBN:9780898711875,Design and Analysis of Algorithms,1,6.046j-spring-2012:16,title_author_auto,medium,Data structures and network algorithms,Robert E. Tarjan,1983,year,valid,both
+6.046j-spring-2012,ISBN:9780914894216,Design and Analysis of Algorithms,1,6.046j-spring-2012:10,isbn13_anchor,high,Graph algorithms,Shimon Even,1979,year,valid,both
+6.046j-spring-2012,ISBN:9789971513016,Design and Analysis of Algorithms,1,6.046j-spring-2012:20,isbn13_anchor,high,An introduction to the theory of numbers,Ivan Morton Niven; H. S. Zuckerman; Hugh L. Montgomery,2000,year,valid,both
+6.100l-fall-2022,ISBN:9780262542364,Introduction to CS and Programming using Python,1,6.100l-fall-2022:1,isbn13_anchor,high,"Introduction to Computation and Programming Using Python, third edition",John Guttag,2021,day,valid,both
+6.441-spring-2010,ISBN:9780471241959,Information Theory,1,6.441-spring-2010:2,isbn13_anchor,high,Elements of information theory,T. M. Cover,2005,year,valid,both
+6.854j-fall-2008,ISBN:9780136175490,Advanced Algorithms,1,6.854j-fall-2008:22,isbn13_anchor,high,Network flows,Ravindra K. Ahuja,1993,year,valid,both
+6.854j-fall-2008,ISBN:9780262024051,Advanced Algorithms,1,6.854j-fall-2008:21,isbn13_anchor,high,Algorithmic number theory,Eric Bach,1996,year,valid,both
+6.854j-fall-2008,ISBN:9780262032933,Advanced Algorithms,1,6.854j-fall-2008:4,isbn13_anchor,high,Introduction to algorithms,Thomas H. Cormen; Charles E. Leiserson; Ronald L. Rivest; Clifford Stein,2001,year,valid,both
+6.854j-fall-2008,ISBN:9780387567402,Advanced Algorithms,1,6.854j-fall-2008:7,isbn13_anchor,high,Geometric algorithms and combinatorial optimization,Martin Grötschel,1993,year,valid,open_library_only
+6.854j-fall-2008,ISBN:9780471956761,Advanced Algorithms,1,6.854j-fall-2008:11,isbn13_anchor,high,Theory and algorithms for linear optimization,Cornelis Roos,1997,year,valid,both
+6.854j-fall-2008,ISBN:9780471982326,Advanced Algorithms,1,6.854j-fall-2008:5,isbn13_anchor,high,Theory of Linear and Integer Programming,Alexander Schrijver,1998,day,valid,both
+6.854j-fall-2008,ISBN:9780521833783,Advanced Algorithms,1,6.854j-fall-2008:12,isbn13_anchor,high,Convex Optimization,Stephen Boyd; Lieven Vandenberghe; Stephen Boyd,2004,day,valid,both
+6.854j-fall-2008,ISBN:9780534949686,Advanced Algorithms,1,6.854j-fall-2008:15,isbn13_anchor,high,Approximation Algorithms for NP-Hard Problems,Dorit Hochbaum,1996,day,valid,both
+6.854j-fall-2008,ISBN:9780716715870,Advanced Algorithms,1,6.854j-fall-2008:8,isbn13_anchor,high,Linear programming,Vašek Chvátal,1983,year,valid,both
+6.854j-fall-2008,ISBN:9780898714913,Advanced Algorithms,1,6.854j-fall-2008:13,title_author_auto,medium,Lectures on modern convex optimization,Aharon Ben-Tal; Arkadi Nemirovski,2001,year,valid,both
+6.854j-fall-2008,ISBN:9783540431541,Advanced Algorithms,1,6.854j-fall-2008:9,isbn13_anchor,high,Combinatorial Optimization,Bernhard Korte; Jens Vygen; B. H. Korte,2002,day,valid,both
+6.854j-fall-2008,ISBN:9783540653677,Advanced Algorithms,1,6.854j-fall-2008:14,isbn13_anchor,high,Approximation Algorithms,Vijay V. Vazirani,2004,day,valid,both
+6.854j-fall-2008,ISBN:9783540779735,Advanced Algorithms,1,6.854j-fall-2008:18,isbn13_anchor,high,Computational Geometry,Mark de Berg; Marc van Kreveld; Mark Overmars; Otfried Schwarzkopf,1997,day,valid,both
+res-6-007-spring-2011,ISBN:9780138097318,Signals and Systems,1,res-6-007-spring-2011:2,isbn13_anchor,high,Signals and systems,Alan V. Oppenheim; Alan S. Willsky,1983,year,valid,both
+res-6-008-spring-2011,ISBN:9780132146357,Digital Signal Processing,1,res-6-008-spring-2011:2,isbn13_anchor,high,Digital signal processing,Alan V. Oppenheim; Ronald Schafer,1975,year,valid,both

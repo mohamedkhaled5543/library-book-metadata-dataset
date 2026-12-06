@@ -1,0 +1,155 @@
+﻿book_key,author_position,author_name,name_status,source
+ISBN:9780030848667,1,Eugene L. Lawler,as_given,Google Books
+ISBN:9780070381247,1,Chung L. Liu,as_given,Google Books
+ISBN:9780073523408,1,"Umesh Vazirani, Algorithms",ambiguous_name_order,Google Books
+ISBN:9780073523408,2,"Christos H. Papadimitriou, Algorithms",ambiguous_name_order,Google Books
+ISBN:9780073523408,3,"Sanjoy Dasgupta, Algorithms",ambiguous_name_order,Google Books
+ISBN:9780073523408,4,Sanjoy Dasgupta,as_given,Open Library
+ISBN:9780073523408,5,Christos H. Papadimitriou,as_given,Open Library
+ISBN:9780073523408,6,Umesh Vazirani,as_given,Open Library
+ISBN:9780130232434,1,Gilles Brassard,as_given,Google Books
+ISBN:9780130232434,2,Paul Bratley,as_given,Google Books
+ISBN:9780130811325,1,Arthur Mattuck,as_given,Google Books
+ISBN:9780131524477,1,Edward M. Reingold,as_given,Google Books
+ISBN:9780131524477,2,Jurg Nievergelt,as_given,Google Books
+ISBN:9780131524477,3,Narsingh Deo,as_given,Google Books
+ISBN:9780131524620,1,Christos H. Papadimitriou,as_given,Google Books
+ISBN:9780131524620,2,Kenneth Steiglitz,as_given,Google Books
+ISBN:9780132146357,1,Alan V. Oppenheim,as_given,Google Books
+ISBN:9780132146357,2,Ronald W. Schafer,as_given,Google Books
+ISBN:9780132146357,3,Ronald Schafer,as_given,Open Library
+ISBN:9780136175490,1,Ravindra K. Ahuja,as_given,Google Books
+ISBN:9780136175490,2,Thomas L. Magnanti,as_given,Google Books
+ISBN:9780136175490,3,James B. Orlin,as_given,Google Books
+ISBN:9780138097318,1,Alan V. Oppenheim,as_given,Google Books
+ISBN:9780138097318,2,Alan S. Willsky,as_given,Google Books
+ISBN:9780138097318,3,Ian T. Young,as_given,Google Books
+ISBN:9780138147570,1,Alan V. Oppenheim,as_given,Open Library
+ISBN:9780138147570,2,Alan S. Willsky,as_given,Open Library
+ISBN:9780139702518,1,Jon Louis Bentley,as_given,Google Books
+ISBN:9780201000238,1,Alfred V. Aho,as_given,Google Books
+ISBN:9780201000238,2,John E. Hopcroft,as_given,Google Books
+ISBN:9780201000238,3,Jeffrey D. Ullman,as_given,Google Books
+ISBN:9780201000290,1,Alfred V. Aho,as_given,Google Books
+ISBN:9780201000290,2,John E. Hopcroft,as_given,Google Books
+ISBN:9780201000290,3,Jeffrey D. Ullman,as_given,Google Books
+ISBN:9780201060355,1,Sara Baase,as_given,Google Books
+ISBN:9780201066739,1,Robert Sedgewick,as_given,Google Books
+ISBN:9780201103311,1,Jon Louis Bentley,as_given,Google Books
+ISBN:9780201118896,1,Jon Louis Bentley,as_given,Google Books
+ISBN:9780201120370,1,Udi Manber,as_given,Google Books
+ISBN:9780201142181,1,Gaston H. Gonnet,as_given,Google Books
+ISBN:9780201142181,2,G. H. Gonnet,as_given,Open Library
+ISBN:9780201417050,1,Jeffrey H. Kingston,as_given,Google Books
+ISBN:9780201417050,2,Jeffrey Kingston,as_given,Open Library
+ISBN:9780201417050,3,Brian Cole,as_given,Open Library
+ISBN:9780201896831,1,Donald Ervin Knuth,as_given,Google Books
+ISBN:9780201896831,2,Donald Knuth,as_given,Open Library
+ISBN:9780201896848,1,Donald Erwin Knuth,as_given,Google Books
+ISBN:9780201896848,2,Donald Knuth,as_given,Open Library
+ISBN:9780201896855,1,Donald Knuth,as_given,Open Library
+ISBN:9780262024051,1,Eric Bach,as_given,Google Books
+ISBN:9780262024051,2,Jeffrey Outlaw Shallit,as_given,Google Books
+ISBN:9780262032933,1,Thomas H Cormen,as_given,Google Books
+ISBN:9780262032933,2,Charles E Leiserson,as_given,Google Books
+ISBN:9780262032933,3,Ronald L Rivest,as_given,Google Books
+ISBN:9780262032933,4,Clifford Stein,as_given,Google Books
+ISBN:9780262032933,5,Thomas H. Cormen,as_given,Open Library
+ISBN:9780262032933,6,Charles E. Leiserson,as_given,Open Library
+ISBN:9780262032933,7,Ronald L. Rivest,as_given,Open Library
+ISBN:9780262033848,1,Thomas H. Cormen,as_given,Google Books
+ISBN:9780262033848,2,Charles E. Leiserson,as_given,Google Books
+ISBN:9780262033848,3,Ronald L. Rivest,as_given,Google Books
+ISBN:9780262033848,4,Clifford Stein,as_given,Google Books
+ISBN:9780262529624,1,John V. Guttag,as_given,Google Books
+ISBN:9780262542364,1,John V. Guttag,as_given,Google Books
+ISBN:9780262542364,2,John Guttag,as_given,Open Library
+ISBN:9780321295354,1,Jon Kleinberg,as_given,Google Books
+ISBN:9780321295354,2,Éva Tardos,as_given,Google Books
+ISBN:9780357670583,1,Michael Sipser,as_given,Open Library
+ISBN:9780387133027,1,Kurt Mehlhorn,as_given,Google Books
+ISBN:9780387136424,1,Kurt Mehlhorn,as_given,Google Books
+ISBN:9780387567402,1,Martin Grötschel,as_given,Open Library
+ISBN:9780387900964,1,K. L. Chung,as_given,Google Books
+ISBN:9780387900964,2,Kai Lai Chung,as_given,Open Library
+ISBN:9780387901596,1,Kai Lai Chung,as_given,Open Library
+ISBN:9780387948607,1,Steven S. Skiena,as_given,Google Books
+ISBN:9780471028512,1,Ivan Niven,as_given,Google Books
+ISBN:9780471028512,2,Herbert S. Zuckerman,as_given,Google Books
+ISBN:9780471028512,3,Ivan Morton Niven,as_given,Open Library
+ISBN:9780471028512,4,H. S. Zuckerman,as_given,Open Library
+ISBN:9780471028512,5,Hugh L. Montgomery,as_given,Open Library
+ISBN:9780471241959,1,Thomas M. Cover,as_given,Google Books
+ISBN:9780471241959,2,Joy A. Thomas,as_given,Google Books
+ISBN:9780471241959,3,T. M. Cover,as_given,Open Library
+ISBN:9780471257080,1,William Feller,as_given,Google Books
+ISBN:9780471257097,1,William Feller,as_given,Google Books
+ISBN:9780471956761,1,Cornelis Roos,as_given,Google Books
+ISBN:9780471956761,2,T. Terlaky,as_given,Google Books
+ISBN:9780471956761,3,J.-Ph. Vial,as_given,Google Books
+ISBN:9780471982326,1,Alexander Schrijver,as_given,Google Books
+ISBN:9780486143668,1,Eugene Lawler,as_given,Google Books
+ISBN:9780521354653,1,W. H. Press,as_given,Google Books
+ISBN:9780521354653,2,B. P. Flannery,as_given,Google Books
+ISBN:9780521354653,3,S. A. Teukolsky,as_given,Google Books
+ISBN:9780521354653,4,W. T. Vetterling,as_given,Google Books
+ISBN:9780521354653,5,William H. Press,as_given,Open Library
+ISBN:9780521354653,6,Brian P. Flannery,as_given,Open Library
+ISBN:9780521354653,7,Saul A. Teukolsky,as_given,Open Library
+ISBN:9780521354653,8,William T. Vetterling,as_given,Open Library
+ISBN:9780521585194,1,Dan Gusfield,as_given,Google Books
+ISBN:9780521833783,1,Stephen P. Boyd,as_given,Google Books
+ISBN:9780521833783,2,Lieven Vandenberghe,as_given,Google Books
+ISBN:9780521833783,3,Stephen Boyd,as_given,Open Library
+ISBN:9780534947286,1,Michael Sipser,as_given,Google Books
+ISBN:9780534949686,1,Dorit S. Hochbaum,as_given,Google Books
+ISBN:9780534949686,2,Dorit Hochbaum,as_given,Open Library
+ISBN:9780534950972,1,Michael Sipser,as_given,Open Library
+ISBN:9780619217648,1,Michael Sipser,as_given,Google Books
+ISBN:9780716710448,1,Michael R. Garey,as_given,Google Books
+ISBN:9780716710448,2,David S. Johnson,as_given,Google Books
+ISBN:9780716710455,1,Michael R. Garey,as_given,Open Library
+ISBN:9780716710455,2,David S. Johnson,as_given,Open Library
+ISBN:9780716715870,1,Vašek Chvátal,as_given,Google Books
+ISBN:9780898711875,1,Robert Endre Tarjan,as_given,Google Books
+ISBN:9780898711875,2,Robert E. Tarjan,as_given,Open Library
+ISBN:9780898712032,1,Laszlo Lovasz,as_given,Google Books
+ISBN:9780898712032,2,László Lovász,as_given,Open Library
+ISBN:9780898714913,1,Aharon Ben-Tal,as_given,Google Books
+ISBN:9780898714913,2,Arkadi Nemirovski,as_given,Google Books
+ISBN:9780914894216,1,Shimon Even,as_given,Google Books
+ISBN:9780914894223,1,Ellis Horowitz,as_given,Google Books
+ISBN:9780914894223,2,Sartaj Sahni,as_given,Google Books
+ISBN:9781133187813,1,Michael Sipser,as_given,Open Library
+ISBN:9781468495140,1,K. L. Chung,as_given,Google Books
+ISBN:9781468495140,2,Farid Aitsahlia,as_given,Google Books
+ISBN:9781475739732,1,K. L. Chung,as_given,Google Books
+ISBN:9783540133025,1,K. Mehlhorn,as_given,Google Books
+ISBN:9783540136415,1,Kurt Mehlhorn,as_given,Google Books
+ISBN:9783540136415,2,K. Mehlhorn,as_given,Open Library
+ISBN:9783540431541,1,Bernhard H. Korte,as_given,Google Books
+ISBN:9783540431541,2,Jens Vygen,as_given,Google Books
+ISBN:9783540431541,3,Bernhard Korte,as_given,Open Library
+ISBN:9783540431541,4,B. H. Korte,as_given,Open Library
+ISBN:9783540653677,1,Vijay V. Vazirani,as_given,Google Books
+ISBN:9783540709176,1,Wolfgang Thomas,as_given,Google Books
+ISBN:9783540709176,2,Pascal Weil,as_given,Open Library
+ISBN:9783540779735,1,Mark de Berg,as_given,Google Books
+ISBN:9783540779735,2,Marc van Kreveld,as_given,Open Library
+ISBN:9783540779735,3,Mark Overmars,as_given,Open Library
+ISBN:9783540779735,4,Otfried Schwarzkopf,as_given,Open Library
+ISBN:9787111602057,1,Michael Sipser,as_given,Google Books
+ISBN:9787510004629,1,Kai Lai Chung,as_given,Google Books
+ISBN:9787510004629,2,Farid AitSahlia,as_given,Google Books
+ISBN:9789024736959,1,J.K. Skwirzynski,as_given,Google Books
+ISBN:9789024736959,2,"NATO Advanced Study Institute on ""Performance Limits in Communication Theory and Practice"" (1986 Castelvecchio Pascoli, Italy)",ambiguous_name_order,Open Library
+ISBN:9789701701164,1,Alan V. Oppenheim,as_given,Google Books
+ISBN:9789701701164,2,Alan S. Willsky,as_given,Google Books
+ISBN:9789701701164,3,S. Hamid Nawab,as_given,Google Books
+ISBN:9789701701164,4,Gloria Mata Hernández,as_given,Google Books
+ISBN:9789971513016,1,Ivan Morton Niven,as_given,Google Books
+ISBN:9789971513016,2,Herbert S. Zuckerman,as_given,Google Books
+ISBN:9789971513016,3,Hugh L. Montgomery,as_given,Google Books
+ISBN:9789971513016,4,H. S. Zuckerman,as_given,Open Library
+NOISBN:GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:LBK2uQEACAAJ,1,Kai Lai Chung,as_given,Google Books
+NOISBN:GB:text:184ed17ba925cc6864c687375e4d693086c05eee8a3693795df41d777f6b8162:vgqp0QEACAAJ,1,Kai Lai Chung,as_given,Google Books

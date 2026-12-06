@@ -6,7 +6,7 @@ from src.mit_collection.isbn import is_valid_isbn13
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 FINAL_PATH = PROJECT_ROOT / "data" / "final" / "mit_reading_items.csv"
-PARSED_PATH = PROJECT_ROOT / "data" / "raw" / "reading_items" / "mit_reading_items_parsed.csv"
+PARSED_PATH = PROJECT_ROOT / "data" / "interim" / "mit_collection" / "mit_reading_items_parsed.csv"
 MANIFEST_PATH = PROJECT_ROOT / "data" / "MANIFEST.csv"
 
 

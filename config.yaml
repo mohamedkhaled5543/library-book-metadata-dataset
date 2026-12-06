@@ -1,0 +1,58 @@
+﻿
+project:
+  name: library_book_metadata
+
+team:
+  - person: 1
+    name: Mohamed Khaled
+    responsibility: MIT Collection
+
+  - person: 2
+    name: Yara Anwar
+    responsibility: API Collection
+
+  - person: 3
+    name: Sarah Sayed
+    responsibility: Profiling & Cleaning
+
+  - person: 4
+    name: Abdelrahman Wael
+    responsibility: Dates, Text & Transformation
+
+  - person: 5
+    name: Doha Mostafaa
+    responsibility: Integration
+
+  - person: 6
+    name: Hager Hasanin Mohamed Abdelgawad
+    responsibility: Validation & Publishing
+
+as_of_utc_date: "2026-12-01"
+
+paths:
+  raw_manifest: data/raw/MANIFEST.csv
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+  figures: reports/figures
+  log_file: logs/pipeline.log
+
+api:
+  timeout_seconds: 30
+  max_retries: 3
+  backoff_seconds: 2
+  open_library_base: "https://openlibrary.org"
+  google_books_base: "https://www.googleapis.com/books/v1/volumes"
+
+scraper:
+  delay_seconds: 1
+  user_agent: "LibraryBookMetadataProject/1.0 (Educational research; contact: mohamedeissa651@gmail.com)"
+
+cleaning:
+  fuzzy_title_threshold: 0.9
+  review_threshold: 0.6
+validation:
+  isbn13_length: 13
+  allowed_date_precisions: [year, month, day]
+  top_n_subjects: 15

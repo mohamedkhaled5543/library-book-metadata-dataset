@@ -1,4 +1,4 @@
-import argparse
+﻿import argparse
 import hashlib
 import json
 import time
@@ -10,8 +10,16 @@ from uuid import uuid4
 
 import requests
 from src.api_collection.prepare_queries import read_csv, write_csv
+from src.settings import load_config
 
-BASE = "https://openlibrary.org"
+_CFG = load_config()
+TIMEOUT = _CFG["api"]["timeout_seconds"]
+MAX_RETRIES = _CFG["api"]["max_retries"]
+BACKOFF = _CFG["api"]["backoff_seconds"]
+DELAY = _CFG["scraper"]["delay_seconds"]
+USER_AGENT = _CFG["scraper"]["user_agent"]
+
+BASE = _CFG["api"]["open_library_base"]
 OUT = Path("data/interim/api_collection")
 RAW = Path("data/raw")
 COMMON = ["file", "source_url", "retrieved_at_utc", "sha256", "rows", "notes",
@@ -144,16 +152,16 @@ def fetch(url, kind, cache, offline, key="", start=0):
             raise ValueError("Set GOOGLE_BOOKS_API_KEY in your private .env")
         params["key"] = key
 
-    for attempt in range(1, 4):
-        time.sleep(1)
+    for attempt in range(1, MAX_RETRIES + 1):
+        time.sleep(DELAY)
         try:
-            response = requests.get(url, params=params, timeout=30,
+            response = requests.get(url, params=params, timeout=TIMEOUT,
                                     allow_redirects=source == "open_library",
-                                    headers={"User-Agent": "UniversityLibraryMetadata/1.0"})
+                                    headers={"User-Agent": USER_AGENT})
         except requests.RequestException:
-            if attempt == 3:
-                raise ValueError("Connection failed after 3 attempts") from None
-            time.sleep(2 ** attempt)
+            if attempt == MAX_RETRIES:
+                raise ValueError(f"Connection failed after {MAX_RETRIES} attempts") from None
+            time.sleep(BACKOFF * 2 ** (attempt - 1))
             continue
 
         if source == "open_library":
@@ -186,8 +194,8 @@ def fetch(url, kind, cache, offline, key="", start=0):
                 raise ValueError("Daily quota reached; resume later")
         if status not in (200, 408, 429, 500, 502, 503, 504):
             break
-        if attempt < 3:
-            wait = 2 ** attempt
+        if attempt < MAX_RETRIES:
+            wait = BACKOFF * 2 ** (attempt - 1)
             retry_after = response.headers.get("Retry-After", "")
             if retry_after.isdigit():
                 wait = max(wait, int(retry_after))

@@ -30,7 +30,6 @@ desktop.ini
 
 # Temporary files and logs
 *.tmp
-*.log
 
 # Local execution artifacts
 *.sqlite3
