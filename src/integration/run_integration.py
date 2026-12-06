@@ -1,3 +1,7 @@
+"""Person 5: python -m src.integration.run_integration (offline; reads data/interim only, writes data/interim/integration).
+
+Nothing in data/raw, data/rejected or data/final is modified. Figures/report go to reports/.
+"""
 from __future__ import annotations
 
 import csv
@@ -36,7 +40,8 @@ def check_invariants(items, books, integrated, record_log, links, unresolved, co
     isbn_count = items.set_index("reading_id")["isbn13_all"].map(lambda v: max(1, len(m.split_isbns(v))))
     assert (per_item <= isbn_count.reindex(per_item.index)).all(), "an item produced more links than ISBNs -> fan-out"
     anchor_pairs = items.assign(isbn=items["isbn13_all"].map(m.split_isbns)).explode("isbn")
-    anchor_pairs = anchor_pairs.merge(integrated[["book_key", "anchor_isbn13"]], left_on="isbn", right_on="anchor_isbn13")
+    verified_books = integrated[integrated["anchor_verified"].astype(str) == "True"]
+    anchor_pairs = anchor_pairs.merge(verified_books[["book_key", "anchor_isbn13"]], left_on="isbn", right_on="anchor_isbn13")
     anchor_pairs = anchor_pairs[anchor_pairs["isbn_is_host_publication"] != "True"]
     assert len(anchor_pairs.drop_duplicates(["reading_id", "book_key"])) == int((links["match_method"] == "isbn13_anchor").sum()), \
         "ISBN link count differs from an independent pandas merge"

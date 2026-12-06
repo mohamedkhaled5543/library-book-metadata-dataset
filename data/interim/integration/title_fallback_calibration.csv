@@ -12,7 +12,7 @@
 6.046j-fall-2005:16,Elementary Probability Theory with Stochastic Processes,not_auto_review,ISBN:9780387900964,ISBN:9780387900964,1.0,True,2
 6.046j-fall-2005:17,Graph Algorithms,correct_auto,ISBN:9780914894216,ISBN:9780914894216,1.0,True,0
 6.046j-fall-2005:18,An Introduction to Probability Theory and Its Applications,correct_auto,ISBN:9780471257097,ISBN:9780471257080;ISBN:9780471257097,1.0,True,0
-6.046j-fall-2005:19,Computers and Intractibility: A Guide to the Theory of NP-Completeness,not_auto_review,ISBN:9780716710448,ISBN:9780716710448,0.9161,True,1
+6.046j-fall-2005:19,Computers and Intractibility: A Guide to the Theory of NP-Completeness,correct_auto,ISBN:9780716710455,ISBN:9780716710455,0.9161,True,0
 6.046j-fall-2005:20,Handbook of Algorithms and Data Structures,correct_auto,ISBN:9780201142181,ISBN:9780201142181,1.0,True,0
 6.046j-fall-2005:21,"Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology",correct_auto,ISBN:9780521585194,ISBN:9780521585194,0.95,True,0
 6.046j-fall-2005:22,Fundamentals of Computer Algorithms,correct_auto,ISBN:9780914894223,ISBN:9780914894223,1.0,True,0
@@ -53,7 +53,7 @@ res-6-008-spring-2011:2,Digital Signal Processing,correct_auto,ISBN:978013214635
 6.046j-spring-2012:8,The Algorithm Design Manual,correct_auto,ISBN:9780387948607,ISBN:9780387948607,1.0,True,0
 6.046j-spring-2012:9,Handbook of Algorithms and Data Structures: Coded in Pascal and C,correct_auto,ISBN:9780201142181,ISBN:9780201142181,0.95,True,0
 6.046j-spring-2012:10,Graph Algorithms,correct_auto,ISBN:9780914894216,ISBN:9780914894216,1.0,True,0
-6.046j-spring-2012:11,Computers and Intractability: A Guide to the Theory of NP-Completeness,not_auto_review,ISBN:9780716710448,ISBN:9780716710455,0.95,True,1
+6.046j-spring-2012:11,Computers and Intractability: A Guide to the Theory of NP-Completeness,correct_auto,ISBN:9780716710455,ISBN:9780716710455,0.95,True,0
 6.046j-spring-2012:12,"Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology",correct_auto,ISBN:9780521585194,ISBN:9780521585194,0.95,True,0
 6.046j-spring-2012:14,Combinatorial Optimization: Algorithms and Complexity,correct_auto,ISBN:9780131524620,ISBN:9780131524620,0.95,True,0
 6.046j-spring-2012:18,An Introduction to Probability Theory and Its Applications,wrong_auto,ISBN:9780471257097,ISBN:9780471257080,1.0,True,0

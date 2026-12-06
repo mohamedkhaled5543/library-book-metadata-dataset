@@ -9,7 +9,8 @@ def book(book_id, source, isbn=None, title="Algorithms", decision="accepted_isbn
     return {"book_id": book_id, "source": source, "title": title, "decision": decision, "query_ids": query, "query_id": query,
             "query_isbn13": "", "isbn13_primary": primary if primary is not None else (isbn or ""), "publication_year": year,
             "possible_duplicate_group": dup, "publisher": "", "language": "en", "page_count": "", "subtitle": "",
-            "publication_date_utc": "", "date_precision": "year", "date_status": "valid", "edition_number": ""}
+            "publication_date_utc": "", "date_precision": "year", "date_status": "valid", "edition_number": "",
+            "availability_raw": "", "query_isbn13": ""}
 
 
 AUTHORS = pd.DataFrame({"book_id": ["OL:1"], "author_position": ["1"], "author_name": ["Donald Knuth"]})
@@ -56,6 +57,39 @@ class MergeATests(unittest.TestCase):
         self.assertEqual(len(integrated), 3)   # ambiguous -> stays its own row
 
 
+class ConfidenceTests(unittest.TestCase):
+    def test_query_only_isbn_is_not_verified_and_joins_book_that_lists_it(self):
+        rows = [book("OL:1", "Open Library", None, primary="9780000000001", query="isbn13:9780000000001|isbn13:9780000000002"),
+                book("GB:1", "Google Books", None, primary="", query="isbn13:9780000000002", decision="accepted_title_auto")]
+        rows[0]["query_isbn13"] = "9780000000001"
+        rows[1]["query_isbn13"] = "9780000000002"
+        isbns = {"OL:1": ["9780000000001", "9780000000002"]}
+        integrated, _, _ = run_a(rows, isbns)
+        self.assertEqual(len(integrated), 1)
+        self.assertEqual(integrated.iloc[0]["cross_source_basis"], "title_only_via_query")
+
+    def test_unverified_anchor_links_as_medium(self):
+        rows = [book("GB:1", "Google Books", None, primary="", query="isbn13:9780000000005", decision="accepted_title_auto")]
+        rows[0]["query_isbn13"] = "9780000000005"
+        integrated, _, _ = run_a(rows, {})
+        self.assertEqual(str(integrated.iloc[0]["anchor_verified"]), "False")
+        items = items_df([{"reading_id": "r1", "title": "x", "isbn13_all": "9780000000005", "isbn13": "9780000000005"}])
+        links, _, _ = m.link_reading_items(items, integrated)
+        self.assertEqual((links.iloc[0]["match_method"], links.iloc[0]["confidence"]), ("isbn13_query_title_only", "medium"))
+
+    def test_availability_is_carried_per_source(self):
+        rows = [book("OL:1", "Open Library", "9780000000001"), book("GB:1", "Google Books", "9780000000001")]
+        rows[0]["availability_raw"] = '{"ocaid":"x"}'
+        rows[1]["availability_raw"] = '{"accessInfo":{}}'
+        integrated, _, _ = run_a(rows, {"OL:1": ["9780000000001"], "GB:1": ["9780000000001"]})
+        self.assertEqual(integrated.iloc[0]["ol_availability_raw"], '{"ocaid":"x"}')
+        self.assertEqual(integrated.iloc[0]["gb_availability_raw"], '{"accessInfo":{}}')
+
+    def test_thresholds_come_from_config(self):
+        from src.integration import config
+        self.assertTrue(0 <= config.REVIEW_SIMILARITY <= config.AUTO_SIMILARITY <= 1)
+
+
 def items_df(rows):
     base = {"course_id": "c", "course_title": "C", "author": "Donald Knuth", "year": "", "isbn_is_host_publication": "False",
             "status": "book_isbn", "item_type": "book"}
@@ -64,7 +98,7 @@ def items_df(rows):
 
 def integrated_df(rows):
     base = {"authors": "Donald Knuth", "publication_year": "2000", "date_precision": "year", "date_status": "valid",
-            "source_status": "both"}
+            "source_status": "both", "anchor_verified": "True"}
     out = pd.DataFrame([{**base, **r} for r in rows])
     out["anchor_isbn13"] = out["book_key"].str.replace("ISBN:", "", regex=False)
     return out

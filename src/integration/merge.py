@@ -1,3 +1,15 @@
+"""Pure functions for Person 5 (Integration). No file I/O here, so every rule is unit-testable.
+
+Two merges, each audited before/after:
+  A. Open Library candidates  +  Google Books candidates  -> one row per book (edition level)
+  B. MIT reading items        +  books                    -> reading_item <-> book links
+
+Identity rules (see reports/integration_report.md):
+  * the book key is an ISBN-13 that passed the check-digit test, never a raw string
+  * records are NOT chained through shared ISBNs (Knuth's 4 ISBNs would collapse 50 records into one blob);
+    every record gets exactly one anchor ISBN, and records with the same anchor are one book
+  * a reading item is joined to a book by ISBN first; title + author is only a fallback and is labelled as such
+"""
 from __future__ import annotations
 
 from collections import defaultdict
@@ -7,6 +19,7 @@ import pandas as pd
 from src.cleaning.text_utils import author_overlap, title_similarity
 from src.integration import config
 
+VERIFIED_ANCHOR_RULES = {"isbn13_primary", "isbn13_query_in_record", "isbn13_first_of_many"}
 DECISION_RANK = {"accepted_isbn": 0, "accepted_manual": 1, "accepted_title_auto": 2}
 
 
@@ -97,6 +110,23 @@ def attach_isbnless(out: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
+def attach_to_secondary_isbn(out: pd.DataFrame) -> pd.DataFrame:
+    """ISBN-less record whose query ISBN is a verified SECONDARY ISBN of one (and only one) other book -> same book.
+    Evidence is the query + title/author check from the API stage, so the book stays medium confidence."""
+    out = out.copy()
+    verified = out[out["anchor_rule"].isin(VERIFIED_ANCHOR_RULES)]
+    owners: dict[str, set] = defaultdict(set)
+    for key, isbns in zip(verified["book_key"], verified["valid_isbn13_all"]):
+        for isbn in split_isbns(isbns):
+            owners[isbn].add(key)
+    for idx, rec in out[out["anchor_rule"] == "query_isbn_title_only"].iterrows():
+        isbn = rec["book_key"].split(":", 1)[1]
+        if len(owners.get(isbn, set())) == 1:
+            out.loc[idx, "book_key"] = next(iter(owners[isbn]))
+            out.loc[idx, "anchor_rule"] = "query_isbn_is_secondary_title_only"
+    return out
+
+
 def assign_anchors(books: pd.DataFrame, isbn_sets: dict[str, list[str]]) -> pd.DataFrame:
     out = books.copy()
     keys, rules, all_isbns = [], [], []
@@ -109,7 +139,7 @@ def assign_anchors(books: pd.DataFrame, isbn_sets: dict[str, list[str]]) -> pd.D
     out["book_key"] = keys
     out["anchor_rule"] = rules
     out["valid_isbn13_all"] = all_isbns
-    return attach_isbnless(out)
+    return attach_to_secondary_isbn(attach_isbnless(out))
 
 
 def merge_open_library_google(books: pd.DataFrame, authors: pd.DataFrame, isbn_sets: dict[str, list[str]]):
@@ -167,6 +197,7 @@ def merge_open_library_google(books: pd.DataFrame, authors: pd.DataFrame, isbn_s
             "book_key": key,
             "anchor_isbn13": key.split(":", 1)[1] if key.startswith("ISBN:") else "",
             "anchor_rule": primary["anchor_rule"],
+            "anchor_verified": primary["anchor_rule"] in VERIFIED_ANCHOR_RULES,
             "isbn13_all": ";".join(sorted(ol_isbns | gb_isbns)),
             "title": primary["title"],
             "subtitle": first("subtitle")[0],
@@ -180,6 +211,8 @@ def merge_open_library_google(books: pd.DataFrame, authors: pd.DataFrame, isbn_s
             "date_precision": first("date_precision")[0],
             "date_status": primary["date_status"],
             "edition_number": first("edition_number")[0],
+            "ol_availability_raw": ol["availability_raw"] if ol is not None and nonblank(ol.get("availability_raw")) else "",
+            "gb_availability_raw": gb["availability_raw"] if gb is not None and nonblank(gb.get("availability_raw")) else "",
             "in_open_library": ol is not None,
             "in_google_books": gb is not None,
             "ol_book_id": ol["book_id"] if ol is not None else "",
@@ -248,6 +281,7 @@ def title_fallback(item: pd.Series, integrated: pd.DataFrame) -> dict:
 CONFIDENCE = {
     "isbn13_anchor": "high",
     "isbn13_secondary": "high",
+    "isbn13_query_title_only": "medium",   # the book's ISBN came from the query, not from the source record
     "title_author_auto": "medium",
 }
 
@@ -259,7 +293,10 @@ def link_reading_items(items: pd.DataFrame, integrated: pd.DataFrame):
     books; (reading_id, book_key) must still be unique.
     """
     isbn_index = build_isbn_index(integrated)
-    anchors = dict(zip(integrated["anchor_isbn13"], integrated["book_key"]))
+    verified = integrated[integrated["anchor_verified"].astype(str) == "True"]
+    unverified = integrated[integrated["anchor_verified"].astype(str) != "True"]
+    anchors = dict(zip(verified["anchor_isbn13"], verified["book_key"]))
+    title_only_anchors = dict(zip(unverified["anchor_isbn13"], unverified["book_key"]))
     titles = dict(zip(integrated["book_key"], integrated["title"]))
 
     link_rows, unresolved = [], []
@@ -283,6 +320,8 @@ def link_reading_items(items: pd.DataFrame, integrated: pd.DataFrame):
                 key, method = anchors[isbn], "isbn13_anchor"
             elif len(isbn_index.get(isbn, [])) == 1:
                 key, method = isbn_index[isbn][0], "isbn13_secondary"
+            elif isbn in title_only_anchors and not isbn_index.get(isbn):
+                key, method = title_only_anchors[isbn], "isbn13_query_title_only"
             elif len(isbn_index.get(isbn, [])) > 1:
                 unresolved.append({**base, "side": "mit", "reason": "isbn_in_several_books",
                                    "detail": f"{isbn} appears as a secondary ISBN of {len(isbn_index[isbn])} books",

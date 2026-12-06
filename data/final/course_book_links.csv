@@ -32,7 +32,7 @@
 6.046j-fall-2005,ISBN:9780521354653,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:31,isbn13_anchor,high,NUMERICAL RECIPES IN C.,William H. Press; Brian P. Flannery; Saul A. Teukolsky; William T. Vetterling,1988,year,valid,both
 6.046j-fall-2005,ISBN:9780521585194,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:21,isbn13_anchor,high,"Algorithms on strings, trees, and sequences",Dan Gusfield,1997,year,valid,both
 6.046j-fall-2005,ISBN:9780534947286,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:34,isbn13_anchor,high,Introduction to the theory of computation,Michael Sipser,1997,year,valid,both
-6.046j-fall-2005,ISBN:9780716710448,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:19,isbn13_anchor,high,Computers and Intractability,Michael R. Garey; David S. Johnson,1979,year,valid,google_books_only
+6.046j-fall-2005,ISBN:9780716710455,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:19,isbn13_secondary,high,Computers and intractability,Michael R. Garey; David S. Johnson,1979,year,valid,both
 6.046j-fall-2005,ISBN:9780898711875,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:35,isbn13_anchor,high,Data structures and network algorithms,Robert E. Tarjan,1983,year,valid,both
 6.046j-fall-2005,ISBN:9780914894216,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:17,isbn13_anchor,high,Graph algorithms,Shimon Even,1979,year,valid,both
 6.046j-fall-2005,ISBN:9780914894223,Introduction to Algorithms SMA 5503,1,6.046j-fall-2005:22,isbn13_anchor,high,Fundamentals of computer algorithms,Ellis Horowitz,1978,year,valid,both
@@ -50,7 +50,7 @@
 6.046j-spring-2012,ISBN:9780471257080,Design and Analysis of Algorithms,1,6.046j-spring-2012:18,isbn13_anchor,high,"An Introduction to Probability Theory and Its Applications, Volume 1",William Feller; William Feller,1968,year,valid,both
 6.046j-spring-2012,ISBN:9780521585194,Design and Analysis of Algorithms,1,6.046j-spring-2012:12,isbn13_anchor,high,"Algorithms on strings, trees, and sequences",Dan Gusfield,1997,year,valid,both
 6.046j-spring-2012,ISBN:9780534947286,Design and Analysis of Algorithms,1,6.046j-spring-2012:15,title_author_auto,medium,Introduction to the theory of computation,Michael Sipser,1997,year,valid,both
-6.046j-spring-2012,ISBN:9780716710455,Design and Analysis of Algorithms,1,6.046j-spring-2012:11,isbn13_anchor,high,Computers and intractability,Michael R. Garey; David S. Johnson,1979,year,valid,open_library_only
+6.046j-spring-2012,ISBN:9780716710455,Design and Analysis of Algorithms,1,6.046j-spring-2012:11,isbn13_anchor,high,Computers and intractability,Michael R. Garey; David S. Johnson,1979,year,valid,both
 6.046j-spring-2012,ISBN:9780898711875,Design and Analysis of Algorithms,1,6.046j-spring-2012:16,title_author_auto,medium,Data structures and network algorithms,Robert E. Tarjan,1983,year,valid,both
 6.046j-spring-2012,ISBN:9780914894216,Design and Analysis of Algorithms,1,6.046j-spring-2012:10,isbn13_anchor,high,Graph algorithms,Shimon Even,1979,year,valid,both
 6.046j-spring-2012,ISBN:9789971513016,Design and Analysis of Algorithms,1,6.046j-spring-2012:20,isbn13_anchor,high,An introduction to the theory of numbers,Ivan Morton Niven; H. S. Zuckerman; Hugh L. Montgomery,2000,year,valid,both

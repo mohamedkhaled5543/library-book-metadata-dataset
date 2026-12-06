@@ -127,6 +127,8 @@ Reconciliation, asserted in code (`check_invariants`):
 Cross-source basis of the {a['matched']} matched books: {', '.join(f'`{k}`: {v}' for k, v in basis.items() if isinstance(k, str) and k)}.
 `title_only_via_query` means the Google record has no ISBN, and was joined through the ISBN query it answered plus title/author checks done in Person 3's stage; it is medium confidence, ISBN-verified ones are high.
 {len(low_title)} matched book(s) have an Open Library vs Google title similarity below 0.6 despite sharing an ISBN: {', '.join(low_title['book_key'].tolist()) or 'none'} (listed for review; the ISBN is trusted).
+Availability: `books_integrated.csv` carries `ol_availability_raw` and `gb_availability_raw` (the source JSON, unparsed, kept separate because the two sources describe different things: Open Library's Internet Archive id vs Google's viewability/saleability). Blank when the source gives none.
+Thresholds are read from `config.yaml` (`cleaning.fuzzy_title_threshold` = {config.AUTO_SIMILARITY}, `cleaning.review_threshold` = {config.REVIEW_SIMILARITY}) so Cleaning and Integration cannot drift apart.
 Publication year differs between the two sources for {year_conf} books (edition vs first-publication year); `books_integrated.publication_year` takes Open Library first, then Google, and `year_conflict=True` marks these rows. Date precision and status are carried unchanged from Person 4.
 
 ## 4. Reading item -> book matching
@@ -134,8 +136,11 @@ Publication year differs between the two sources for {year_conf} books (edition 
 | Method | Reading items | Confidence |
 |---|---|---|
 | `isbn13_anchor` (verified ISBN-13 equals the book's anchor ISBN) | {method.get('isbn13_anchor', 0)} | high |
-| `isbn13_secondary` (only a secondary ISBN matches) | {method.get('isbn13_secondary', 0)} | high |
+| `isbn13_secondary` (a secondary ISBN that a source record itself lists matches) | {method.get('isbn13_secondary', 0)} | high |
+| `isbn13_query_title_only` (the book's ISBN came only from an API query, not from a source record) | {method.get('isbn13_query_title_only', 0)} | medium |
 | `title_author_auto` (no usable ISBN; title + author fallback) | {method.get('title_author_auto', 0)} | medium |
+
+Confidence is about **where the ISBN came from**. An ISBN printed in an Open Library or Google record is verified evidence (high). An ISBN that is only the ISBN we searched for, with the record accepted by title and author (a Google record without ISBNs), is `anchor_verified = False` and can never produce a `high` link. When such a record's query ISBN is a verified secondary ISBN of another book, it joins that book and the cross-source basis is `title_only_via_query` (medium).
 
 Rules:
 1. ISBN first. A reading item with several ISBNs can legitimately link to several books.
