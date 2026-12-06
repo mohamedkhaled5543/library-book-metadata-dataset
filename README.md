@@ -91,7 +91,7 @@ project data.
 
 ### 6.2. Books by Language
 
-Final books: English is most common (73/75). This chart counts source candidates before integration, so its totals differ from the final 75 books.
+Final books: English is most common (73/75). This chart counts the 75 final integrated books.
 
 ![Books by Language](reports/figures/books_by_language.png)
 

@@ -1,4 +1,4 @@
-"""Build reports/visualization_notes.md: one or two sentences per figure, numbers computed from the data.
+﻿"""Build reports/visualization_notes.md: one or two sentences per figure, numbers computed from the data.
 
 Run alone:  python -m src.visualization_notes
 """
@@ -29,13 +29,13 @@ def build(cfg=None):
               f"The busiest decade is {top_dec}-{top_dec + 9} with {int(decades.max())} books; "
               f"partial dates count only their observed year.")
 
-    # 2. books by language (stage note, pre-integration candidates)
+    # 2. (final books)
     lang_file = ROOT / reports / "books_by_language_notes.md"
     lang_lines = []
     if lang_file.exists():
         lang_lines = [l[2:].strip() for l in lang_file.read_text(encoding="utf-8").splitlines() if l.startswith("- ")]
     s_lang = (" ".join(lang_lines) + " " if lang_lines else "") + \
-        "This chart counts source candidates before integration, so its totals differ from the final 75 books."
+        "This chart counts the 75 final integrated books."
 
     # 3. top subjects
     top = _csv(f"{reports}/top_subjects_counts.csv")

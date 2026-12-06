@@ -1,4 +1,4 @@
-import argparse
+﻿import argparse
 import hashlib
 import json
 import time
@@ -19,7 +19,7 @@ BACKOFF = _CFG["api"]["backoff_seconds"]
 DELAY = _CFG["scraper"]["delay_seconds"]
 USER_AGENT = _CFG["scraper"]["user_agent"]
 
-BASE = "https://openlibrary.org"
+BASE = _CFG["api"]["open_library_base"]
 OUT = Path("data/interim/api_collection")
 RAW = Path("data/raw")
 COMMON = ["file", "source_url", "retrieved_at_utc", "sha256", "rows", "notes",

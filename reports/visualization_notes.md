@@ -10,7 +10,7 @@ File: `reports/figures/publication_year_histogram_final.png`
 ## Figure 2: Books by language
 File: `reports/figures/books_by_language.png`
 
-Final books: English is most common (73/75). This chart counts source candidates before integration, so its totals differ from the final 75 books.
+Final books: English is most common (73/75). This chart counts the 75 final integrated books.
 
 ## Figure 3: Top 15 subjects
 File: `reports/figures/top15_subjects.png`

@@ -42,6 +42,8 @@ api:
   timeout_seconds: 30
   max_retries: 3
   backoff_seconds: 2
+  open_library_base: "https://openlibrary.org"
+  google_books_base: "https://www.googleapis.com/books/v1/volumes"
 
 scraper:
   delay_seconds: 1

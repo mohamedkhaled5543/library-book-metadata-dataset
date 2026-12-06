@@ -1,5 +1,4 @@
-
-import argparse
+﻿import argparse
 import json
 import os
 from pathlib import Path
@@ -7,8 +6,9 @@ from urllib.parse import urlencode
 
 from src.api_collection.open_library import fetch, load_cache, jd, read_csv, write_csv, OUT
 from src.mit_collection.isbn import to_isbn13
+from src.settings import load_config
 
-BASE = "https://www.googleapis.com/books/v1/volumes"
+BASE = load_config()["api"]["google_books_base"]
 PAGE_SIZE = 10
 
 
